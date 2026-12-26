@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://yashchaudhary.dev/">Website</a> ·
   <a href="https://github.com/BuilderHelm">BuilderHelm</a> ·
-  <a href="https://huggingface.co/imYash973">Hugging Face</a> ·
+  <a href="https://huggingface.co/BuilderHelm">Hugging Face</a> ·
   <a href="https://x.com/imYash973">X @imYash973</a> ·
   <a href="https://x.com/ZenVoiceAI">X @ZenVoiceAI</a>
 </p>
@@ -159,6 +159,6 @@ Nano fits into less than half a gigabyte of GPU memory. The larger model cuts av
 <p>
   <a href="https://x.com/imYash973"><img src="./assets/personal-x.png" height="40" alt="Personal X" /></a>
   <a href="https://x.com/ZenVoiceAI"><img src="./assets/zenvoice-x.png" height="40" alt="ZenVoice on X" /></a>
-  <a href="https://huggingface.co/imYash973"><img src="./assets/hugging-face.png" height="40" alt="Hugging Face" /></a>
+  <a href="https://huggingface.co/BuilderHelm"><img src="./assets/hugging-face.png" height="40" alt="BuilderHelm on Hugging Face" /></a>
   <a href="https://www.linkedin.com/in/imychaudhary22/"><img src="./assets/linkedin.png" height="40" alt="LinkedIn" /></a>
 </p>
