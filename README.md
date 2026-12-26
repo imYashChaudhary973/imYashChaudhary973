@@ -130,7 +130,7 @@ Nano fits into less than half a gigabyte of GPU memory. The larger model cuts av
 
 [![Language mix by source bytes across eight projects, led by Swift, TypeScript and Python](./assets/languages.svg)](#technical-stack)
 
-<sub>Based on GitHub’s language breakdown across eight public and private projects. Larger codebases carry more weight. The percentages measure code size, not time spent coding.</sub>
+<sub>Based on GitHub’s language breakdown across eight public and private projects. Public repositories refresh daily; private ones use totals saved on 26 December 2026. Larger codebases carry more weight. The percentages measure code size, not time spent coding.</sub>
 
 [![Default branch commits, merged pull requests and releases for four public projects](./assets/projects.svg)](#featured-engineering-work)
 

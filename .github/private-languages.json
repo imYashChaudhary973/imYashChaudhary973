@@ -1,0 +1,17 @@
+{
+  "projects": 4,
+  "bytes": {
+    "C++": 20473,
+    "CMake": 482,
+    "CSS": 9278,
+    "HTML": 95803,
+    "Java": 1561,
+    "JavaScript": 18146,
+    "Jinja": 12535,
+    "Kotlin": 93835,
+    "Python": 719206,
+    "Ruby": 13680,
+    "Shell": 111338,
+    "Swift": 5431676
+  }
+}

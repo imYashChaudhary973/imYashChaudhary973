@@ -11,12 +11,19 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Render contribution cards
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh api graphql -F query=@.github/calendar.graphql | python3 .github/activity.py
+      - name: Render language card
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for repo in BuilderHelm/BuilderHelmAudio BuilderHelm/BuilderHelmMetal BuilderHelm/ClipHelm imYashChaudhary973/BuilderHelm; do
+            gh api "repos/$repo/languages"
+          done | jq -s . | python3 .github/languages.py
       - name: Render public model cards
         continue-on-error: true
         run: |
@@ -25,6 +32,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/{activity,calendar,patterns,projects,models}.svg
+          git add assets/{activity,calendar,patterns,projects,models,languages}.svg
           git diff --cached --quiet || git commit -m "Refresh profile activity"
           git push
