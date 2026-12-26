@@ -1,0 +1,23 @@
+{
+  user(login: "imYashChaudhary973") {
+    contributionsCollection {
+      totalCommitContributions
+      totalPullRequestContributions
+      totalRepositoriesWithContributedCommits
+      contributionCalendar {
+        weeks { contributionDays { date contributionCount } }
+      }
+    }
+  }
+  audio: repository(owner: "BuilderHelm", name: "BuilderHelmAudio") { ...Project }
+  metal: repository(owner: "BuilderHelm", name: "BuilderHelmMetal") { ...Project }
+  clips: repository(owner: "BuilderHelm", name: "ClipHelm") { ...Project }
+  desktop: repository(owner: "imYashChaudhary973", name: "BuilderHelm") { ...Project }
+}
+
+fragment Project on Repository {
+  name
+  releases { totalCount }
+  pullRequests(states: MERGED) { totalCount }
+  defaultBranchRef { target { ... on Commit { history(first: 1) { totalCount } } } }
+}

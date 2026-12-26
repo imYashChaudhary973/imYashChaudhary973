@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 286" font-family="Arial,sans-serif">
+<rect x="0" y="0" width="960" height="286" rx="16" fill="#0b0c10"/>
+<text x="24" y="36" font-size="16" fill="#ccfa7b" font-weight="700" text-anchor="start">PUBLIC PROJECTS</text>
+<text x="934" y="36" font-size="15" fill="#b1b3c1" font-weight="500" text-anchor="end">Through 26 Dec 2026</text>
+<text x="525" y="78" font-size="17" fill="#b1b3c1" font-weight="500" text-anchor="end">Commits</text>
+<text x="735" y="78" font-size="17" fill="#b1b3c1" font-weight="500" text-anchor="end">Merged PRs</text>
+<text x="922" y="78" font-size="17" fill="#b1b3c1" font-weight="500" text-anchor="end">Releases</text>
+<rect x="21" y="88" width="918" height="40" rx="8" fill="#181920"/>
+<text x="36" y="114" font-size="18" fill="#f7f7fa" font-weight="600" text-anchor="start">BuilderHelmAudio</text>
+<text x="525" y="114" font-size="19" fill="#ccfa7b" font-weight="700" text-anchor="end">23</text>
+<text x="735" y="114" font-size="19" fill="#b89aff" font-weight="700" text-anchor="end">13</text>
+<text x="922" y="114" font-size="19" fill="#ffac79" font-weight="700" text-anchor="end">9</text>
+<rect x="21" y="134" width="918" height="40" rx="8" fill="#181920"/>
+<text x="36" y="160" font-size="18" fill="#f7f7fa" font-weight="600" text-anchor="start">BuilderHelmMetal</text>
+<text x="525" y="160" font-size="19" fill="#ccfa7b" font-weight="700" text-anchor="end">37</text>
+<text x="735" y="160" font-size="19" fill="#b89aff" font-weight="700" text-anchor="end">9</text>
+<text x="922" y="160" font-size="19" fill="#ffac79" font-weight="700" text-anchor="end">3</text>
+<rect x="21" y="180" width="918" height="40" rx="8" fill="#181920"/>
+<text x="36" y="206" font-size="18" fill="#f7f7fa" font-weight="600" text-anchor="start">ClipHelm</text>
+<text x="525" y="206" font-size="19" fill="#ccfa7b" font-weight="700" text-anchor="end">74</text>
+<text x="735" y="206" font-size="19" fill="#b89aff" font-weight="700" text-anchor="end">23</text>
+<text x="922" y="206" font-size="19" fill="#ffac79" font-weight="700" text-anchor="end">0</text>
+<rect x="21" y="226" width="918" height="40" rx="8" fill="#181920"/>
+<text x="36" y="252" font-size="18" fill="#f7f7fa" font-weight="600" text-anchor="start">BuilderHelm</text>
+<text x="525" y="252" font-size="19" fill="#ccfa7b" font-weight="700" text-anchor="end">331</text>
+<text x="735" y="252" font-size="19" fill="#b89aff" font-weight="700" text-anchor="end">37</text>
+<text x="922" y="252" font-size="19" fill="#ffac79" font-weight="700" text-anchor="end">0</text>
+</svg>

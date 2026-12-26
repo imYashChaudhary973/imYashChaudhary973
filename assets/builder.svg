@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 202" font-family="Arial,sans-serif">
+ <rect x="1" y="1" width="466" height="200" rx="16" fill="#101116" stroke="#2c2e38"/>
+ <text x="23" y="34" fill="#ffac79" font-size="14" font-weight="bold" letter-spacing="1.2">06  /  DEVELOPER TOOLS</text>
+ <path d="M426 38l15-15m-14 0h14v14" stroke="#ffac79" stroke-width="2" fill="none"/>
+ <text x="22" y="73" fill="#fafafa" font-size="28" font-weight="bold">BuilderHelm</text>
+ <g fill="#c8c9d4" font-size="19"><text x="23" y="107">Give coding agents separate branches,</text><text x="23" y="132">run tests and review changes in one app.</text></g>
+ <path stroke="#2c2e38" d="M23 151h422"/>
+ <text x="23" y="181" fill="#ffac79" font-size="16">Electron   /   TypeScript   /   Git</text>
+</svg>

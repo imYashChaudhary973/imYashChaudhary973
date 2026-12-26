@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 202" font-family="Arial,sans-serif">
+ <rect x="1" y="1" width="466" height="200" rx="16" fill="#101116" stroke="#2c2e38"/>
+ <text x="23" y="34" fill="#b89aff" font-size="14" font-weight="bold" letter-spacing="1.2">02  /  GPU RUNTIME</text>
+ <path d="M426 38l15-15m-14 0h14v14" stroke="#b89aff" stroke-width="2" fill="none"/>
+ <text x="22" y="73" fill="#fafafa" font-size="28" font-weight="bold">BuilderHelmMetal</text>
+ <g fill="#c8c9d4" font-size="19"><text x="23" y="107">Run Cohere Transcribe 2 directly on</text><text x="23" y="132">Apple silicon with custom GPU kernels.</text></g>
+ <path stroke="#2c2e38" d="M23 151h422"/>
+ <text x="23" y="181" fill="#b89aff" font-size="16">Metal   /   Swift   /   macOS</text>
+</svg>
