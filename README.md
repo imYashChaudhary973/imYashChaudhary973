@@ -22,7 +22,7 @@
 ![Languages and tools including Swift, Kotlin, Metal, Python, C++, TypeScript, Core ML, PyTorch, Hugging Face, NumPy, Jupyter, OpenCV, Xcode, Android, Gradle, Electron, React, Node.js, Vite, Tailwind CSS, Cloudflare, PostgreSQL, Git and GitHub Actions](./assets/stack.png)
 
 <details>
-<summary><picture><source media="(max-width: 600px)" srcset="./assets/ask-stack-small.svg"><img src="./assets/ask-stack.svg" width="94%" align="middle" alt="Inside the stack: Frameworks, model formats and hardware"></picture></summary>
+<summary><picture><source media="(max-width: 600px)" srcset="./assets/ask-stack-small.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/ask-stack-light.svg"><img src="./assets/ask-stack.svg" width="94%" align="top" alt="Inside the stack: Frameworks, model formats and hardware"></picture></summary>
 
 <picture><source media="(max-width: 600px)" srcset="./assets/answer-stack-small.svg"><img src="./assets/answer-stack.svg" width="100%" alt="Apple apps: SwiftUI and AppKit for interfaces, AVFoundation for capture and playback, Swift concurrency for streaming audio. Android: Kotlin, input methods, C++ and LiteRT for local inference. Model training: PyTorch and NeMo for speech, Hugging Face for checkpoints and evaluations. Deployment: Core ML on the Neural Engine, Metal on the GPU, MLX and GGUF for local models. Evaluation: Word error rate by language, latency percentiles, peak memory and tests with added noise."></picture>
 
@@ -48,7 +48,7 @@
 <h3><picture><source media="(prefers-color-scheme: light)" srcset="./assets/title-engineering-light.svg"><img src="./assets/title-engineering.svg" height="28" alt="Engineering focus"></picture></h3>
 
 <details open>
-<summary><picture><source media="(max-width: 600px)" srcset="./assets/ask-speech-small.svg"><img src="./assets/ask-speech.svg" width="94%" align="middle" alt="Speech recognition: Can a second pass through the same layers catch more words?"></picture></summary>
+<summary><picture><source media="(max-width: 600px)" srcset="./assets/ask-speech-small.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/ask-speech-light.svg"><img src="./assets/ask-speech.svg" width="94%" align="top" alt="Speech recognition: Can a second pass through the same layers catch more words?"></picture></summary>
 
 <picture><source media="(max-width: 600px)" srcset="./assets/answer-speech-small.svg"><img src="./assets/answer-speech.svg" width="100%" alt="I tried feeding an encoder’s early predictions back through a group of layers. On our 25-language test, the experimental model ran 18–25% slower on the M5 Neural Engine. Its average word error rate was 0.10 percentage points lower than V2’s, a difference small enough to be noise."></picture>
 
@@ -57,7 +57,7 @@
 </details>
 
 <details>
-<summary><picture><source media="(max-width: 600px)" srcset="./assets/ask-inference-small.svg"><img src="./assets/ask-inference.svg" width="94%" align="middle" alt="On-device inference: When should speech run on the GPU?"></picture></summary>
+<summary><picture><source media="(max-width: 600px)" srcset="./assets/ask-inference-small.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/ask-inference-light.svg"><img src="./assets/ask-inference.svg" width="94%" align="top" alt="On-device inference: When should speech run on the GPU?"></picture></summary>
 
 <picture><source media="(max-width: 600px)" srcset="./assets/answer-inference-small.svg"><img src="./assets/answer-inference.svg" width="100%" alt="I write Metal kernels and test Core ML models on the Neural Engine. I measure how long a short utterance takes, how much memory the model uses, and whether the transcript still matches the original implementation."></picture>
 
@@ -66,7 +66,7 @@
 </details>
 
 <details>
-<summary><picture><source media="(max-width: 600px)" srcset="./assets/ask-dictation-small.svg"><img src="./assets/ask-dictation.svg" width="94%" align="middle" alt="Dictation: How much should a model edit what you said?"></picture></summary>
+<summary><picture><source media="(max-width: 600px)" srcset="./assets/ask-dictation-small.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/ask-dictation-light.svg"><img src="./assets/ask-dictation.svg" width="94%" align="top" alt="Dictation: How much should a model edit what you said?"></picture></summary>
 
 <picture><source media="(max-width: 600px)" srcset="./assets/answer-dictation-small.svg"><img src="./assets/answer-dictation.svg" width="100%" alt="I train small models to punctuate speech, restore capitalization and remove false starts. The tricky part is preserving names, numbers and deliberate repetition."></picture>
 
@@ -75,7 +75,7 @@
 </details>
 
 <details>
-<summary><picture><source media="(max-width: 600px)" srcset="./assets/ask-streaming-small.svg"><img src="./assets/ask-streaming.svg" width="94%" align="middle" alt="Streaming audio: How do you know when someone has finished speaking?"></picture></summary>
+<summary><picture><source media="(max-width: 600px)" srcset="./assets/ask-streaming-small.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/ask-streaming-light.svg"><img src="./assets/ask-streaming.svg" width="94%" align="top" alt="Streaming audio: How do you know when someone has finished speaking?"></picture></summary>
 
 <picture><source media="(max-width: 600px)" srcset="./assets/answer-streaming-small.svg"><img src="./assets/answer-streaming.svg" width="100%" alt="A pause can mean “I’m done” or “I’m thinking.” I’m exploring how voice activity detection and an end-of-utterance model can work together so the keyboard responds quickly without cutting off the next phrase."></picture>
 

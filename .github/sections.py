@@ -17,6 +17,8 @@ from cards import gray, lime, orange, purple, rect, text, white
 out = Path("assets")
 panel, border, soft = "#0b0c10", "#262a33", "#d5d7e0"
 green, violet = "#7fa83a", "#8f6fe0"  # Benchmark bars: Nano, full size
+mid = {lime: "#648a28", purple: "#8465d6", orange: "#bd6227"}
+dark = {lime: "#4d7c0f", purple: "#6d4fc4", orange: "#b4540a"}
 fonts = {w: instantiateVariableFont(TTFont(sys.argv[1]), {"wght": w}) for w in (400, 700)}
 upm = fonts[400]["head"].unitsPerEm
 advance = fonts[400]["hmtx"]["a"][0] / upm
@@ -52,8 +54,8 @@ def write(name, width, height, body):
     (out / f"{name}.svg").write_text("\n".join([svg, *body, "</svg>\n"]), encoding="utf8")
 
 
-def box(width, height, x=0):
-    return f'<rect x="{x + .5}" y=".5" width="{width - 1}" height="{height - 1}" rx="14" fill="{panel}" stroke="{border}"/>'
+def box(width, height):
+    return f'<rect x="0.5" y=".5" width="{width - 1}" height="{height - 1}" rx="14" fill="{panel}" stroke="{border}"/>'
 
 
 def wrap(words, limit):
@@ -149,30 +151,28 @@ for suffix, width, pad, size, lead in [("", 846, 24, 15, 25), ("-small", 360, 18
     m.body.insert(0, box(width, height))
     m.save(f"about{suffix}", width, height)
 
+    # Questions sit beside GitHub's arrow without a box, so the arrow and cards share a left edge.
+    # Phones get one set of mid-tones that reads on both dark and light pages.
     for name, label, color, question in [*questions, ("stack", "Inside the stack", lime, "Frameworks, model formats and hardware")]:
-        m = Mono()
-        w = 794 if not suffix else 338
         if suffix:
-            lines = wrap(question, int((w - 32) / (13 * advance)))
-            height = 48 + 20 * len(lines)
-            m.line(16, 28, label, 14, color, 700)
+            m = Mono()
+            m.line(6, 17, label, 14, mid[color], 700)
+            lines = wrap(question, int((338 - 6) / (13 * advance)))
             for i, line in enumerate(lines):
-                m.line(16, 52 + 20 * i, line, 13, soft)
-        else:
-            height = 48
-            m.line(18, 29, label, 14, color, 700)
-            m.line(204, 29, question, 14, soft)
-        m.body.insert(0, box(w, height))
-        m.save(f"ask-{name}{suffix}", w, height + 8)  # Space above the opened answer
+                m.line(6, 39 + 20 * i, line, 13, "#767e89")
+            m.save(f"ask-{name}-small", 338, 32 + 20 * len(lines))
+            continue
+        for theme, tint, ink in [("", color, soft), ("-light", dark[color], "#1f2328")]:
+            m = Mono()
+            m.line(6, 17, label, 15, tint, 700)
+            m.line(192, 17, question, 15, ink)
+            m.save(f"ask-{name}{theme}", 794, 30)
 
-    # The answers start 15px in, lining up with the question boxes beside GitHub's arrow
     for name, _, color, _ in questions:
         m = Mono()
-        left, w = (15, 795) if not suffix else (16, 338)
-        inner = 18 if not suffix else 16
         size_a, lead_a = (14, 24) if not suffix else (13, 21)
-        height = prose(m, [answers[name]], left + inner, 32, int((w - 2 * inner) / (size_a * advance)), size_a, lead_a, color) + 22
-        m.body.insert(0, box(w, height, left))
+        height = prose(m, [answers[name]], pad, 32, int((width - 2 * pad) / (size_a * advance)), size_a, lead_a, color) + 22
+        m.body.insert(0, box(width, height))
         m.save(f"answer-{name}{suffix}", width, height)
 
     m = Mono()
@@ -181,19 +181,18 @@ for suffix, width, pad, size, lead in [("", 846, 24, 15, 25), ("-small", 360, 18
     m.save(f"focus{suffix}", width, height)
 
     m = Mono()
-    left, w, inner = (16, 338, 16) if suffix else (15, 795, 18)
-    height = rows(m, stack, left + inner, w - 2 * inner, *((13, 21, 0) if suffix else (14, 24, 156)))
-    m.body.insert(0, box(w, height, left))
+    height = rows(m, stack, pad, width - 2 * pad, *((13, 21, 0) if suffix else (14, 24, 156)))
+    m.body.insert(0, box(width, height))
     m.save(f"answer-stack{suffix}", width, height)
 
 for name, label, color in buttons:
-    m, left = Mono(), 15  # Transparent space, lining up with the answers
+    m = Mono()
     w = round(len(label) * advance * 13) + 50
-    m.body.append(f'<rect x="{left + .5}" y=".5" width="{w - 1}" height="33" rx="9" fill="#171a21" stroke="#353841"/>')
-    m.line(left + 14, 22, label, 13, color, 700)
-    x = left + w - 24
+    m.body.append(f'<rect x=".5" y=".5" width="{w - 1}" height="33" rx="9" fill="#171a21" stroke="#353841"/>')
+    m.line(14, 22, label, 13, color, 700)
+    x = w - 24
     m.body.append(f'<path d="M{x} 21l8-8m-6.5 0h6.5v6.5" fill="none" stroke="{color}" stroke-width="1.7"/>')
-    m.save(f"go-{name}", left + w, 34)
+    m.save(f"go-{name}", w, 34)
 
 # Model cards
 for name, kind, color, value, unit, title, lines in [
