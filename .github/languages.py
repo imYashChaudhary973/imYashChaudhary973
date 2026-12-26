@@ -32,5 +32,5 @@ for i,((name,n),color) in enumerate(zip(rows,colors)):
                  text(x+273,y,f"{share:.1%}",18,color,700,"end")])
 body.extend([text(155,172,len(projects)+private["projects"],42,white,700,"middle"),
              text(155,197,"projects",17,gray,500,"middle")])
-body.append(text(24,320,"Measured by code size. Public projects refresh daily, private totals are from 26 Dec 2026.",14,gray))
+body.append(text(24,320,"Measured by code size. Public projects refresh every two days, private totals are from 26 Dec 2026.",14,gray))
 save("languages",338,body)

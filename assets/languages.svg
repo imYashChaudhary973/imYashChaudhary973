@@ -48,5 +48,5 @@
 <text x="905" y="235" font-size="18" fill="#7c8396" font-weight="700" text-anchor="end">0.2%</text>
 <text x="155" y="172" font-size="42" fill="#f7f7fa" font-weight="700" text-anchor="middle">8</text>
 <text x="155" y="197" font-size="17" fill="#b1b3c1" font-weight="500" text-anchor="middle">projects</text>
-<text x="24" y="320" font-size="14" fill="#b1b3c1" font-weight="500" text-anchor="start">Measured by code size. Public projects refresh daily, private totals are from 26 Dec 2026.</text>
+<text x="24" y="320" font-size="14" fill="#b1b3c1" font-weight="500" text-anchor="start">Measured by code size. Public projects refresh every two days, private totals are from 26 Dec 2026.</text>
 </svg>
