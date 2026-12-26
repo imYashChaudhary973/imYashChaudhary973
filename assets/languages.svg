@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 338" font-family="Arial,sans-serif">
 <rect x="0" y="0" width="960" height="338" rx="16" fill="#0b0c10"/>
 <text x="24" y="36" font-size="16" fill="#ccfa7b" font-weight="700" text-anchor="start">LANGUAGES   /   CODE BYTES</text>
-<text x="934" y="36" font-size="15" fill="#b1b3c1" font-weight="500" text-anchor="end">Through 27 Dec 2026</text>
+<text x="934" y="36" font-size="15" fill="#b1b3c1" font-weight="500" text-anchor="end">Through 26 Dec 2026</text>
 <circle cx="155" cy="172" r="91" fill="none" stroke="#ffac79" stroke-width="25" stroke-dasharray="356.2221 600" transform="rotate(-90.00000 155 172)"/>
 <rect x="315" y="70" width="12" height="12" rx="4" fill="#ffac79"/>
 <text x="339" y="83" font-size="18" fill="#f7f7fa" font-weight="500" text-anchor="start">Swift</text>
