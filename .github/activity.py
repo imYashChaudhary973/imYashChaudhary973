@@ -36,7 +36,7 @@ for i,(label,value,caption,color) in enumerate(cards):
                  text(x+16,y+74,value,37,color,700),text(x+17,y+102,caption,15,gray)])
 save("activity",322,body)
 
-body = [rect(0,0,960,269,"#0b0c10",16),text(24,37,"DAILY ACTIVITY",16,lime,700)]
+body = [rect(0,0,960,290,"#0b0c10",16),text(24,37,"DAILY ACTIVITY",16,lime,700)]
 palette = ["#21232b","#3d5233","#638747","#91c659",lime]
 for i,c in enumerate(palette):
     body.append(rect(804+i*17,24,13,13,c,3))
@@ -52,7 +52,8 @@ for d,n in zip(dates,counts):
 body.append(text(24,232,"Contributions per day",16,white,600))
 for i,label in enumerate(["0","1–3","4–9","10–19","20+"]):
     body.extend([rect(455+i*98,219,14,14,palette[i],3),text(476+i*98,232,label,15,gray)])
-save("calendar",269,body)
+body.append(text(24,268,"Includes private contributions, details hidden. Commit, pull request and repository counts cover visible activity only.",14,gray))
+save("calendar",290,body)
 
 body = []
 for offset,title,color,values,labels in [
@@ -70,7 +71,7 @@ for offset,title,color,values,labels in [
             body.append(text(x,213,labels[i],14,gray,500,"middle"))
 save("patterns",235,body)
 
-body = [rect(0,0,960,286,"#0b0c10",16),text(24,36,"PUBLIC PROJECTS",16,lime,700),
+body = [rect(0,0,960,312,"#0b0c10",16),text(24,36,"PUBLIC PROJECTS",16,lime,700),
         text(934,36,f"Through {dates[-1]:%d %b %Y}",15,gray,500,"end")]
 for x,title in [(525,"Commits"),(735,"Merged PRs"),(922,"Releases")]:
     body.append(text(x,78,title,17,gray,500,"end"))
@@ -82,4 +83,5 @@ for i,key in enumerate(("audio","metal","clips","desktop")):
                  text(525,y+4,project["defaultBranchRef"]["target"]["history"]["totalCount"],19,lime,700,"end"),
                  text(735,y+4,project["pullRequests"]["totalCount"],19,purple,700,"end"),
                  text(922,y+4,project["releases"]["totalCount"],19,orange,700,"end")])
-save("projects",286,body)
+body.append(text(24,296,"Totals include all contributors. Commits are counted on each default branch.",14,gray))
+save("projects",312,body)

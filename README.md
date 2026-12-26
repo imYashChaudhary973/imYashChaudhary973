@@ -93,8 +93,6 @@
 
 [![BuilderHelm model repositories and most downloaded models over the last 30 days](./assets/models.svg)](https://huggingface.co/BuilderHelm/models?sort=downloads)
 
-At BuilderHelm we fine-tune models, experiment with their architecture and publish device-ready versions of other teams’ work. Here are three places to dig into the results.
-
 <p align="center">
   <a href="https://huggingface.co/BuilderHelm/Cadence-Masubi-V2-Multilingual-CoreML"><img src="./assets/model-cadence.svg" width="274" alt="Cadence Masubi V2: fine-tuned on 104.3 hours of multilingual speech, then exported as FP16 and INT8 from the same checkpoint" /></a>
   <a href="https://huggingface.co/BuilderHelm/Llama-Kanso-Fude-1.0"><img src="./assets/model-fude.svg" width="274" alt="Llama Kanso Fude: trained on 212,545 examples to turn raw transcripts into punctuated text and remove disfluencies" /></a>
@@ -102,8 +100,6 @@ At BuilderHelm we fine-tune models, experiment with their architecture and publi
 </p>
 
 <picture><source media="(max-width: 600px)" srcset="./assets/benchmark-small.svg"><img src="./assets/benchmark.svg" width="100%" alt="Apple M5 benchmark, Nano versus full size. Speed relative to real time: 360× and 127×. Average word error rate: 5.28% and 3.70%. GPU memory: 0.49 GB and 2.18 GB. Download: 427 MB and 2.09 GB."></picture>
-
-Nano fits into less than half a gigabyte of GPU memory. The larger model cuts average word error rate by 1.58 percentage points. These measurements apply to our M5 test machine.
 
 <p align="center">
   <a href="https://huggingface.co/BuilderHelm/Cohere-Transcribe-2-Nano-Metal"><img src="./assets/link-nano.png" width="412" alt="Get Nano: 360× real time in a 427 MB download" /></a>
@@ -120,18 +116,12 @@ Nano fits into less than half a gigabyte of GPU memory. The larger model cuts av
 
 [![Language mix by source bytes across eight projects, led by Swift, TypeScript and Python](./assets/languages.svg)](#technical-stack)
 
-<sub>Based on GitHub’s language breakdown across eight public and private projects. Public repositories refresh daily; private ones use totals saved on 26 December 2026. Larger codebases carry more weight. The percentages measure code size, not time spent coding.</sub>
-
 [![Default branch commits, merged pull requests and releases for four public projects](./assets/projects.svg)](#featured-engineering-work)
-
-<sub>Project totals include all contributors. Commit counts cover each repository’s default branch.</sub>
 
 <h4 align="center" id="contribution-activity"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/heading-contribution-activity-light.svg"><img src="./assets/heading-contribution-activity.svg" width="320" alt="Contribution activity"></picture></h4>
 
 [![Daily contributions over the GitHub calendar year](./assets/calendar.svg)](https://github.com/imYashChaudhary973?tab=overview)
 [![Contributions by week for the last twelve weeks and by weekday over the full calendar](./assets/patterns.svg)](https://github.com/imYashChaudhary973?tab=overview)
-
-<sub>GitHub’s calendar includes contributions with private details hidden. Commit, pull request and repository counts reflect the activity GitHub makes visible. Weekly labels mark the start of each seven-day period.</sub>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 

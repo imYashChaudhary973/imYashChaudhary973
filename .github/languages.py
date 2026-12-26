@@ -19,7 +19,7 @@ rows = sizes.most_common(10)
 if len(sizes) > 10:
     rows.append(("Other",total-sum(n for _,n in rows)))
 colors = [orange,purple,lime,"#67c6fe","#e08cb8","#56d6ba","#ffdc7a","#a2a4ff","#fa7d80","#c5d1e1","#7c8396"]
-body = [rect(0,0,960,308,"#0b0c10",16),text(24,36,"LANGUAGES   /   CODE BYTES",16,lime,700),
+body = [rect(0,0,960,338,"#0b0c10",16),text(24,36,"LANGUAGES   /   CODE BYTES",16,lime,700),
         text(934,36,f"Through {date.today():%d %b %Y}",15,gray,500,"end")]
 angle = -90
 for i,((name,n),color) in enumerate(zip(rows,colors)):
@@ -32,4 +32,5 @@ for i,((name,n),color) in enumerate(zip(rows,colors)):
                  text(x+273,y,f"{share:.1%}",18,color,700,"end")])
 body.extend([text(155,172,len(projects)+private["projects"],42,white,700,"middle"),
              text(155,197,"projects",17,gray,500,"middle")])
-save("languages",308,body)
+body.append(text(24,320,"Measured by code size. Public projects refresh daily, private totals are from 26 Dec 2026.",14,gray))
+save("languages",338,body)
