@@ -240,7 +240,7 @@
 <rect x="562" y="114" width="13" height="13" rx="3" fill="#3d5233"/>
 <rect x="562" y="130" width="13" height="13" rx="3" fill="#3d5233"/>
 <rect x="562" y="146" width="13" height="13" rx="3" fill="#21232b"/>
-<rect x="562" y="162" width="13" height="13" rx="3" fill="#21232b"/>
+<rect x="562" y="162" width="13" height="13" rx="3" fill="#3d5233"/>
 <text x="562" y="68" font-size="14" fill="#b1b3c1" font-weight="500" text-anchor="start">Aug</text>
 <rect x="562" y="178" width="13" height="13" rx="3" fill="#91c659"/>
 <rect x="578" y="82" width="13" height="13" rx="3" fill="#91c659"/>
@@ -249,8 +249,8 @@
 <rect x="578" y="130" width="13" height="13" rx="3" fill="#21232b"/>
 <rect x="578" y="146" width="13" height="13" rx="3" fill="#3d5233"/>
 <rect x="578" y="162" width="13" height="13" rx="3" fill="#3d5233"/>
-<rect x="578" y="178" width="13" height="13" rx="3" fill="#21232b"/>
-<rect x="594" y="82" width="13" height="13" rx="3" fill="#3d5233"/>
+<rect x="578" y="178" width="13" height="13" rx="3" fill="#3d5233"/>
+<rect x="594" y="82" width="13" height="13" rx="3" fill="#21232b"/>
 <rect x="594" y="98" width="13" height="13" rx="3" fill="#3d5233"/>
 <rect x="594" y="114" width="13" height="13" rx="3" fill="#21232b"/>
 <rect x="594" y="130" width="13" height="13" rx="3" fill="#21232b"/>
