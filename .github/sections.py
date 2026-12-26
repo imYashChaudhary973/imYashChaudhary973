@@ -31,7 +31,7 @@ class Mono:
     def __init__(self):
         self.defs, self.body = {}, []
 
-    def line(self, x, y, words, size, color, weight=400):
+    def line(self, x, y, words, size, color, weight=400, spacing=0):
         font = fonts[weight]
         cmap, glyphs = font.getBestCmap(), font.getGlyphSet()
         scale = size / upm
@@ -44,7 +44,7 @@ class Mono:
                 pen = SVGPathPen(glyphs, ntos=lambda n: f"{n:.0f}")
                 glyphs[cmap[ord(char)]].draw(pen)
                 self.defs[key] = f'<path id="{key}" d="{pen.getCommands()}"/>'
-            uses.append(f'<use href="#{key}" x="{i * advance * upm:.0f}"/>')
+            uses.append(f'<use href="#{key}" x="{i * (advance + spacing) * upm:.0f}"/>')
         self.body.append(f'<g fill="{color}" transform="translate({x} {y}) scale({scale:.5f} {-scale:.5f})">{"".join(uses)}</g>')
 
     def save(self, name, width, height):
@@ -101,12 +101,20 @@ def rows(m, items, x, width, size, lead, label_width):
     return y
 
 
-# Headings, for dark and light pages
-for name, title in [("about", "About me"), ("engineering", "Engineering focus"), ("focus", "Current focus")]:
-    for suffix, color in [("", "#f0f6fc"), ("-light", "#1f2328")]:
-        m = Mono()
-        m.line(0, 21, title, 22, color, 700)
-        m.save(f"title-{name}{suffix}", round(len(title) * advance * 22) + 1, 28)
+# Headings, for dark and light pages. Each level shares one canvas width, so phones shrink them equally.
+headings = [
+    (28, 510, 38, ["About me", "Technical stack", "Featured engineering work", "Engineering focus",
+                   "Models and benchmarks", "GitHub analytics", "Current focus", "Find me online"]),
+    (16, 320, 24, ["Languages and repositories", "Contribution activity"]),
+]
+spacing = .12
+for size, width, height, titles in headings:
+    for title in titles:
+        length = (len(title) * (advance + spacing) - spacing) * size
+        for suffix, color in [("", "#f0f6fc"), ("-light", "#1f2328")]:
+            m = Mono()
+            m.line(round((width - length) / 2, 2), round(height / 2 + size * .365, 2), title.upper(), size, color, 700, spacing)
+            m.save(f"heading-{title.lower().replace(' ', '-')}{suffix}", width, height)
 
 about = [
     "I’m a student and indie developer in New Delhi. I build ZenVoice, a dictation app for Mac, and work on speech recognition at BuilderHelm. Most days I’m somewhere between a Python training run, a Metal kernel and a native app.",

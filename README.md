@@ -9,7 +9,7 @@
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-<h3><picture><source media="(prefers-color-scheme: light)" srcset="./assets/title-about-light.svg"><img src="./assets/title-about.svg" height="28" alt="About me"></picture></h3>
+<h3 align="center" id="about-me"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/heading-about-me-light.svg"><img src="./assets/heading-about-me.svg" width="510" alt="About me"></picture></h3>
 
 <picture><source media="(max-width: 600px)" srcset="./assets/about-small.svg"><img src="./assets/about.svg" width="100%" alt="I’m a student and indie developer in New Delhi. I build ZenVoice, a dictation app for Mac, and work on speech recognition at BuilderHelm. Most days I’m somewhere between a Python training run, a Metal kernel and a native app. The problem I keep coming back to is what happens between the last word you say and the first line you see. A speech model has to hear you in a noisy room. The app has to tell a pause from the end of a sentence. Then a text model has to clean up the result without changing what you meant. I want all three steps to run on the device in your hand."></picture>
 
@@ -21,7 +21,7 @@
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-### Technical stack
+<h3 align="center" id="technical-stack"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/heading-technical-stack-light.svg"><img src="./assets/heading-technical-stack.svg" width="510" alt="Technical stack"></picture></h3>
 
 ![Languages and tools including Swift, Kotlin, Metal, Python, C++, TypeScript, Core ML, PyTorch, Hugging Face, NumPy, Jupyter, OpenCV, Xcode, Android, Gradle, Electron, React, Node.js, Vite, Tailwind CSS, Cloudflare, PostgreSQL, Git and GitHub Actions](./assets/stack.png)
 
@@ -34,7 +34,7 @@
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-### Featured engineering work
+<h3 align="center" id="featured-engineering-work"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/heading-featured-engineering-work-light.svg"><img src="./assets/heading-featured-engineering-work.svg" width="510" alt="Featured engineering work"></picture></h3>
 
 <p align="center">
   <a href="https://github.com/BuilderHelm/BuilderHelmAudio"><img width="49%" src="./assets/audio.svg" alt="BuilderHelmAudio — Swift SDK for live captions, voice detection and speaker diarization" /></a>
@@ -49,7 +49,7 @@
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-<h3><picture><source media="(prefers-color-scheme: light)" srcset="./assets/title-engineering-light.svg"><img src="./assets/title-engineering.svg" height="28" alt="Engineering focus"></picture></h3>
+<h3 align="center" id="engineering-focus"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/heading-engineering-focus-light.svg"><img src="./assets/heading-engineering-focus.svg" width="510" alt="Engineering focus"></picture></h3>
 
 <details open>
 <summary><picture><source media="(max-width: 600px)" srcset="./assets/row-speech-small.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/row-speech-light.svg"><img src="./assets/row-speech.svg" width="94%" align="top" alt="Speech recognition: Can a second pass through the same layers catch more words?"></picture></summary>
@@ -89,7 +89,7 @@
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-### Models and benchmarks
+<h3 align="center" id="models-and-benchmarks"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/heading-models-and-benchmarks-light.svg"><img src="./assets/heading-models-and-benchmarks.svg" width="510" alt="Models and benchmarks"></picture></h3>
 
 [![BuilderHelm model repositories and most downloaded models over the last 30 days](./assets/models.svg)](https://huggingface.co/BuilderHelm/models?sort=downloads)
 
@@ -112,11 +112,11 @@ Nano fits into less than half a gigabyte of GPU memory. The larger model cuts av
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-### GitHub analytics
+<h3 align="center" id="github-analytics"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/heading-github-analytics-light.svg"><img src="./assets/heading-github-analytics.svg" width="510" alt="GitHub analytics"></picture></h3>
 
 [![GitHub overview with eight contribution metrics](./assets/activity.svg)](https://github.com/imYashChaudhary973?tab=overview)
 
-#### Languages and repositories
+<h4 align="center" id="languages-and-repositories"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/heading-languages-and-repositories-light.svg"><img src="./assets/heading-languages-and-repositories.svg" width="320" alt="Languages and repositories"></picture></h4>
 
 [![Language mix by source bytes across eight projects, led by Swift, TypeScript and Python](./assets/languages.svg)](#technical-stack)
 
@@ -126,7 +126,7 @@ Nano fits into less than half a gigabyte of GPU memory. The larger model cuts av
 
 <sub>Project totals include all contributors. Commit counts cover each repository’s default branch.</sub>
 
-#### Contribution activity
+<h4 align="center" id="contribution-activity"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/heading-contribution-activity-light.svg"><img src="./assets/heading-contribution-activity.svg" width="320" alt="Contribution activity"></picture></h4>
 
 [![Daily contributions over the GitHub calendar year](./assets/calendar.svg)](https://github.com/imYashChaudhary973?tab=overview)
 [![Contributions by week for the last twelve weeks and by weekday over the full calendar](./assets/patterns.svg)](https://github.com/imYashChaudhary973?tab=overview)
@@ -135,13 +135,13 @@ Nano fits into less than half a gigabyte of GPU memory. The larger model cuts av
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-<h3><picture><source media="(prefers-color-scheme: light)" srcset="./assets/title-focus-light.svg"><img src="./assets/title-focus.svg" height="28" alt="Current focus"></picture></h3>
+<h3 align="center" id="current-focus"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/heading-current-focus-light.svg"><img src="./assets/heading-current-focus.svg" width="510" alt="Current focus"></picture></h3>
 
 <picture><source media="(max-width: 600px)" srcset="./assets/focus-small.svg"><img src="./assets/focus.svg" width="100%" alt="Shipping: Improving the Mac dictation experience and bringing ZenVoice to iPhone and Android. Building: Making it easier to switch speech models without rewriting the audio capture, streaming and captioning code in an app. Testing: Measuring how accents, background noise and long pauses affect multilingual transcription. Exploring next: Trying smaller models and fewer inference steps to shorten the wait for a finished sentence on mobile hardware."></picture>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-### Find me online
+<h3 align="center" id="find-me-online"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/heading-find-me-online-light.svg"><img src="./assets/heading-find-me-online.svg" width="510" alt="Find me online"></picture></h3>
 
 <p>
   <a href="https://x.com/imYash973"><img src="./assets/personal-x.png" height="40" alt="Personal X" /></a>
