@@ -80,6 +80,23 @@ def prose(m, paragraphs, x, y, limit, size, lead, color):
     return y - lead - 12
 
 
+def rows(m, items, x, width, size, lead, label_width):
+    """Draw labeled rows, with labels above the text when label_width is 0. Returns the height."""
+    y = 0
+    for i, (label, color, words) in enumerate(items):
+        if i:
+            m.body.append(rect(x, y, width, 1, border, 0))
+        y += 17 + size
+        m.line(x, y, label, size, color, 700)
+        if not label_width:
+            y += lead
+        for line in wrap(words, int((width - label_width) / (size * advance))):
+            m.line(x + label_width, y, line, size, soft)
+            y += lead
+        y += 22 - lead
+    return y
+
+
 # Headings, for dark and light pages
 for name, title in [("about", "About me"), ("engineering", "Engineering focus"), ("focus", "Current focus")]:
     for suffix, color in [("", "#f0f6fc"), ("-light", "#1f2328")]:
@@ -110,6 +127,13 @@ buttons = [
     ("voice", "Voice detection", lime),
     ("utterance", "End of utterance", lime),
 ]
+stack = [
+    ("Apple apps", lime, "SwiftUI and AppKit for interfaces, AVFoundation for capture and playback, Swift concurrency for streaming audio."),
+    ("Android", purple, "Kotlin, input methods, C++ and LiteRT for local inference."),
+    ("Model training", orange, "PyTorch and NeMo for speech, Hugging Face for checkpoints and evaluations."),
+    ("Deployment", lime, "Core ML on the Neural Engine, Metal on the GPU, MLX and GGUF for local models."),
+    ("Evaluation", purple, "Word error rate by language, latency percentiles, peak memory and tests with added noise."),
+]
 focus = [
     ("Shipping", lime, "Improving the Mac dictation experience and bringing ZenVoice to iPhone and Android."),
     ("Building", purple, "Making it easier to switch speech models without rewriting the audio capture, streaming and captioning code in an app."),
@@ -125,7 +149,7 @@ for suffix, width, pad, size, lead in [("", 846, 24, 15, 25), ("-small", 360, 18
     m.body.insert(0, box(width, height))
     m.save(f"about{suffix}", width, height)
 
-    for name, label, color, question in questions:
+    for name, label, color, question in [*questions, ("stack", "Inside the stack", lime, "Frameworks, model formats and hardware")]:
         m = Mono()
         w = 794 if not suffix else 338
         if suffix:
@@ -151,23 +175,16 @@ for suffix, width, pad, size, lead in [("", 846, 24, 15, 25), ("-small", 360, 18
         m.body.insert(0, box(w, height, left))
         m.save(f"answer-{name}{suffix}", width, height)
 
-    m, y = Mono(), 0
-    for i, (label, color, words) in enumerate(focus):
-        if i:
-            m.body.append(rect(pad, y, width - 2 * pad, 1, border, 0))
-        y += 20 + size - 3
-        m.line(pad, y, label, size, color, 700)
-        x = pad
-        if suffix:
-            y += lead
-        else:
-            x += 156
-        for line in wrap(words, int((width - pad - x) / (size * advance))):
-            m.line(x, y, line, size, soft)
-            y += lead
-        y += 18 - lead + 4
-    m.body.insert(0, box(width, y))
-    m.save(f"focus{suffix}", width, y)
+    m = Mono()
+    height = rows(m, focus, pad, width - 2 * pad, size, lead, 0 if suffix else 156)
+    m.body.insert(0, box(width, height))
+    m.save(f"focus{suffix}", width, height)
+
+    m = Mono()
+    left, w, inner = (16, 338, 16) if suffix else (15, 795, 18)
+    height = rows(m, stack, left + inner, w - 2 * inner, *((13, 21, 0) if suffix else (14, 24, 156)))
+    m.body.insert(0, box(w, height, left))
+    m.save(f"answer-stack{suffix}", width, height)
 
 for name, label, color in buttons:
     m, left = Mono(), 15  # Transparent space, lining up with the answers

@@ -22,15 +22,9 @@
 ![Languages and tools including Swift, Kotlin, Metal, Python, C++, TypeScript, Core ML, PyTorch, Hugging Face, NumPy, Jupyter, OpenCV, Xcode, Android, Gradle, Electron, React, Node.js, Vite, Tailwind CSS, Cloudflare, PostgreSQL, Git and GitHub Actions](./assets/stack.png)
 
 <details>
-<summary><strong>Inside the stack</strong> · Frameworks, model formats and hardware</summary>
+<summary><picture><source media="(max-width: 600px)" srcset="./assets/ask-stack-small.svg"><img src="./assets/ask-stack.svg" width="94%" align="middle" alt="Inside the stack: Frameworks, model formats and hardware"></picture></summary>
 
-| Area | What I use |
-| --- | --- |
-| Apple apps | SwiftUI and AppKit for interfaces, AVFoundation for capture and playback, Swift concurrency for streaming audio |
-| Android | Kotlin, input methods, C++ and LiteRT for local inference |
-| Model training | PyTorch and NeMo for speech, Hugging Face for checkpoints and evaluations |
-| Deployment | Core ML on the Neural Engine, Metal on the GPU, MLX and GGUF for local models |
-| Evaluation | Word error rate by language, latency percentiles, peak memory and tests with added noise |
+<picture><source media="(max-width: 600px)" srcset="./assets/answer-stack-small.svg"><img src="./assets/answer-stack.svg" width="100%" alt="Apple apps: SwiftUI and AppKit for interfaces, AVFoundation for capture and playback, Swift concurrency for streaming audio. Android: Kotlin, input methods, C++ and LiteRT for local inference. Model training: PyTorch and NeMo for speech, Hugging Face for checkpoints and evaluations. Deployment: Core ML on the Neural Engine, Metal on the GPU, MLX and GGUF for local models. Evaluation: Word error rate by language, latency percentiles, peak memory and tests with added noise."></picture>
 
 </details>
 
