@@ -56,36 +56,36 @@
 <details open>
 <summary><picture><source media="(max-width: 600px)" srcset="./assets/ask-speech-small.svg"><img src="./assets/ask-speech.svg" width="94%" align="middle" alt="Speech recognition: Can a second pass through the same layers catch more words?"></picture></summary>
 
-I tried feeding an encoder’s early predictions back through a group of layers. On our 25-language test, the experimental model ran 18–25% slower on the M5 Neural Engine. Its average word error rate was 0.10 percentage points lower than V2’s, a difference small enough to be noise.
+<picture><source media="(max-width: 600px)" srcset="./assets/answer-speech-small.svg"><img src="./assets/answer-speech.svg" width="100%" alt="I tried feeding an encoder’s early predictions back through a group of layers. On our 25-language test, the experimental model ran 18–25% slower on the M5 Neural Engine. Its average word error rate was 0.10 percentage points lower than V2’s, a difference small enough to be noise."></picture>
 
-[Read the experiment and benchmarks ↗](https://huggingface.co/BuilderHelm/Cadence-Masubi-V3-LARM-CoreML)
+<a href="https://huggingface.co/BuilderHelm/Cadence-Masubi-V3-LARM-CoreML"><img src="./assets/go-speech.svg" height="34" alt="Read the experiment and benchmarks"></a>
 
 </details>
 
 <details>
 <summary><picture><source media="(max-width: 600px)" srcset="./assets/ask-inference-small.svg"><img src="./assets/ask-inference.svg" width="94%" align="middle" alt="On-device inference: When should speech run on the GPU?"></picture></summary>
 
-I write Metal kernels and test Core ML models on the Neural Engine. I measure how long a short utterance takes, how much memory the model uses, and whether the transcript still matches the original implementation.
+<picture><source media="(max-width: 600px)" srcset="./assets/answer-inference-small.svg"><img src="./assets/answer-inference.svg" width="100%" alt="I write Metal kernels and test Core ML models on the Neural Engine. I measure how long a short utterance takes, how much memory the model uses, and whether the transcript still matches the original implementation."></picture>
 
-[Explore the GPU benchmarks ↗](https://github.com/BuilderHelm/BuilderHelmMetal#readme)
+<a href="https://github.com/BuilderHelm/BuilderHelmMetal#readme"><img src="./assets/go-inference.svg" height="34" alt="See the GPU benchmarks"></a>
 
 </details>
 
 <details>
 <summary><picture><source media="(max-width: 600px)" srcset="./assets/ask-dictation-small.svg"><img src="./assets/ask-dictation.svg" width="94%" align="middle" alt="Dictation: How much should a model edit what you said?"></picture></summary>
 
-I train small models to punctuate speech, restore capitalization and remove false starts. The tricky part is preserving names, numbers and deliberate repetition.
+<picture><source media="(max-width: 600px)" srcset="./assets/answer-dictation-small.svg"><img src="./assets/answer-dictation.svg" width="100%" alt="I train small models to punctuate speech, restore capitalization and remove false starts. The tricky part is preserving names, numbers and deliberate repetition."></picture>
 
-[See Kanso Fude’s before-and-after examples ↗](https://huggingface.co/BuilderHelm/Llama-Kanso-Fude-1.0)
+<a href="https://huggingface.co/BuilderHelm/Llama-Kanso-Fude-1.0"><img src="./assets/go-dictation.svg" height="34" alt="See Kanso Fude’s before-and-after examples"></a>
 
 </details>
 
 <details>
 <summary><picture><source media="(max-width: 600px)" srcset="./assets/ask-streaming-small.svg"><img src="./assets/ask-streaming.svg" width="94%" align="middle" alt="Streaming audio: How do you know when someone has finished speaking?"></picture></summary>
 
-A pause can mean “I’m done” or “I’m thinking.” I’m exploring how voice activity detection and an end-of-utterance model can work together so the keyboard responds quickly without cutting off the next phrase.
+<picture><source media="(max-width: 600px)" srcset="./assets/answer-streaming-small.svg"><img src="./assets/answer-streaming.svg" width="100%" alt="A pause can mean “I’m done” or “I’m thinking.” I’m exploring how voice activity detection and an end-of-utterance model can work together so the keyboard responds quickly without cutting off the next phrase."></picture>
 
-[Voice detection](https://huggingface.co/BuilderHelm/Silero-VAD-CoreML) · [End-of-utterance recognition](https://huggingface.co/BuilderHelm/Parakeet-Realtime-EOU-120M-CoreML)
+<a href="https://huggingface.co/BuilderHelm/Silero-VAD-CoreML"><img src="./assets/go-voice.svg" height="34" alt="Voice detection model"></a> <a href="https://huggingface.co/BuilderHelm/Parakeet-Realtime-EOU-120M-CoreML"><img src="./assets/go-utterance.svg" height="34" alt="End-of-utterance recognition model"></a>
 
 </details>
 

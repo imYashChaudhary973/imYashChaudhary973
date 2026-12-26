@@ -52,8 +52,8 @@ def write(name, width, height, body):
     (out / f"{name}.svg").write_text("\n".join([svg, *body, "</svg>\n"]), encoding="utf8")
 
 
-def box(width, height):
-    return f'<rect x=".5" y=".5" width="{width - 1}" height="{height - 1}" rx="14" fill="{panel}" stroke="{border}"/>'
+def box(width, height, x=0):
+    return f'<rect x="{x + .5}" y=".5" width="{width - 1}" height="{height - 1}" rx="14" fill="{panel}" stroke="{border}"/>'
 
 
 def wrap(words, limit):
@@ -63,6 +63,21 @@ def wrap(words, limit):
             lines.append("")
         lines[-1] = f"{lines[-1]} {word}".strip()
     return lines
+
+
+def prose(m, paragraphs, x, y, limit, size, lead, color):
+    """Draw wrapped paragraphs with *highlights*, returning the last baseline."""
+    bold = False
+    for paragraph in paragraphs:
+        for line in wrap(paragraph, limit):
+            column = 0
+            for i, part in enumerate(line.split("*")):
+                bold ^= i > 0
+                m.line(round(x + column * size * advance, 2), y, part, size, color if bold else soft, 700 if bold else 400)
+                column += len(part)
+            y += lead
+        y += 12
+    return y - lead - 12
 
 
 # Headings, for dark and light pages
@@ -82,6 +97,19 @@ questions = [
     ("dictation", "Dictation", orange, "How much should a model edit what you said?"),
     ("streaming", "Streaming audio", lime, "How do you know when someone has finished speaking?"),
 ]
+answers = {
+    "speech": "I tried feeding an encoder’s early predictions back through a group of layers. On our 25-language test, the experimental model ran *18–25% slower* on the M5 Neural Engine. Its average word error rate was *0.10 percentage points lower* than V2’s, a difference small enough to be noise.",
+    "inference": "I write Metal kernels and test Core ML models on the Neural Engine. I measure *how long a short utterance takes,* how much memory the model uses, and whether the transcript still matches the original implementation.",
+    "dictation": "I train small models to punctuate speech, restore capitalization and remove false starts. The tricky part is *preserving names, numbers and deliberate repetition.*",
+    "streaming": "A pause can mean *“I’m done”* or *“I’m thinking.”* I’m exploring how voice activity detection and an end-of-utterance model can work together so the keyboard responds quickly without cutting off the next phrase.",
+}
+buttons = [
+    ("speech", "Read the experiment", lime),
+    ("inference", "See the GPU benchmarks", purple),
+    ("dictation", "See before and after", orange),
+    ("voice", "Voice detection", lime),
+    ("utterance", "End of utterance", lime),
+]
 focus = [
     ("Shipping", lime, "Improving the Mac dictation experience and bringing ZenVoice to iPhone and Android."),
     ("Building", purple, "Making it easier to switch speech models without rewriting the audio capture, streaming and captioning code in an app."),
@@ -92,17 +120,8 @@ focus = [
 for suffix, width, pad, size, lead in [("", 846, 24, 15, 25), ("-small", 360, 18, 14, 22)]:
     limit = int((width - 2 * pad) / (size * advance))
 
-    m, y, bold = Mono(), pad + size, False
-    for paragraph in about:
-        for line in wrap(paragraph, limit):
-            x = 0
-            for i, part in enumerate(line.split("*")):
-                bold ^= i > 0
-                m.line(round(pad + x * size * advance, 2), y, part, size, lime if bold else soft, 700 if bold else 400)
-                x += len(part)
-            y += lead
-        y += 12
-    height = y - lead - 12 + pad
+    m = Mono()
+    height = prose(m, about, pad, pad + size, limit, size, lead, lime) + pad
     m.body.insert(0, box(width, height))
     m.save(f"about{suffix}", width, height)
 
@@ -122,6 +141,16 @@ for suffix, width, pad, size, lead in [("", 846, 24, 15, 25), ("-small", 360, 18
         m.body.insert(0, box(w, height))
         m.save(f"ask-{name}{suffix}", w, height + 8)  # Space above the opened answer
 
+    # The answers start 15px in, lining up with the question boxes beside GitHub's arrow
+    for name, _, color, _ in questions:
+        m = Mono()
+        left, w = (15, 795) if not suffix else (16, 338)
+        inner = 18 if not suffix else 16
+        size_a, lead_a = (14, 24) if not suffix else (13, 21)
+        height = prose(m, [answers[name]], left + inner, 32, int((w - 2 * inner) / (size_a * advance)), size_a, lead_a, color) + 22
+        m.body.insert(0, box(w, height, left))
+        m.save(f"answer-{name}{suffix}", width, height)
+
     m, y = Mono(), 0
     for i, (label, color, words) in enumerate(focus):
         if i:
@@ -139,6 +168,15 @@ for suffix, width, pad, size, lead in [("", 846, 24, 15, 25), ("-small", 360, 18
         y += 18 - lead + 4
     m.body.insert(0, box(width, y))
     m.save(f"focus{suffix}", width, y)
+
+for name, label, color in buttons:
+    m, left = Mono(), 15  # Transparent space, lining up with the answers
+    w = round(len(label) * advance * 13) + 50
+    m.body.append(f'<rect x="{left + .5}" y=".5" width="{w - 1}" height="33" rx="9" fill="#171a21" stroke="#353841"/>')
+    m.line(left + 14, 22, label, 13, color, 700)
+    x = left + w - 24
+    m.body.append(f'<path d="M{x} 21l8-8m-6.5 0h6.5v6.5" fill="none" stroke="{color}" stroke-width="1.7"/>')
+    m.save(f"go-{name}", left + w, 34)
 
 # Model cards
 for name, kind, color, value, unit, title, lines in [
