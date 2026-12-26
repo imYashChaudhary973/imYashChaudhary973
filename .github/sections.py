@@ -1,5 +1,5 @@
 # /// script
-# dependencies = ["fonttools"]
+# dependencies = ["fonttools", "resvg-py"]
 # ///
 """Draw the JetBrains Mono sections and the model cards. Edit the text here, then run from the repo root:
 
@@ -7,11 +7,13 @@
 
 Font (SIL OFL 1.1): https://github.com/google/fonts/tree/main/ofl/jetbrainsmono
 """
+from base64 import b64encode
 from pathlib import Path
 import sys
 from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.ttLib import TTFont
 from fontTools.varLib.instancer import instantiateVariableFont
+import resvg_py
 from cards import gray, lime, orange, purple, rect, text, white
 
 out = Path("assets")
@@ -193,6 +195,32 @@ for name, label, color in buttons:
     x = w - 24
     m.body.append(f'<path d="M{x} 21l8-8m-6.5 0h6.5v6.5" fill="none" stroke="{color}" stroke-width="1.7"/>')
     m.save(f"go-{name}", w, 34)
+
+# Link cards, saved as PNG because they contain logo images
+link_cards = [
+    [274, ("models", "huggingface", lime, "Explore our models", "On Hugging Face, ready for Core ML, Metal and GGUF."),
+          ("sdks", "builderhelm", purple, "Browse the SDKs", "Live captions, voice detection and GPU speech for your app."),
+          ("zenvoice", "zenvoice", orange, "Try ZenVoice", "Speak into any app and get clean text, all on your device.")],
+    [412, ("nano", "huggingface", lime, "Get Nano", "The fast one: 360× real time, 427 MB."),
+          ("full", "huggingface", purple, "Get the full-size model", "The accurate one: 3.70% word error rate, 2.09 GB.")],
+]
+for width, *group in link_cards:
+    wrapped = [wrap(words, int((width - 36) / (12.5 * advance))) for *_, words in group]
+    height = 110 + 20 * max(map(len, wrapped))
+    for (name, logo, color, label, _), lines in zip(group, wrapped):
+        m = Mono()
+        image = b64encode(Path(f".github/logos/{logo}.png").read_bytes()).decode()
+        x = width - 31
+        m.body += [box(width, height), '<clipPath id="logo"><rect x="18" y="18" width="38" height="38" rx="9"/></clipPath>',
+                   f'<image x="18" y="18" width="38" height="38" clip-path="url(#logo)" href="data:image/png;base64,{image}"/>',
+                   f'<path d="M{x} 32l10-10m-8 0h8v8" fill="none" stroke="{color}" stroke-width="2"/>']
+        m.line(18, 86, label, 15, white, 700)
+        for i, line in enumerate(lines):
+            m.line(18, 110 + 20 * i, line, 12.5, gray)
+        m.save(f"link-{name}", width, height)
+        svg = out / f"link-{name}.svg"
+        svg.with_suffix(".png").write_bytes(bytes(resvg_py.svg_to_bytes(svg_string=svg.read_text(encoding="utf8"), width=width * 3)))
+        svg.unlink()
 
 # Model cards
 for name, kind, color, value, unit, title, lines in [

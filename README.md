@@ -13,7 +13,11 @@
 
 <picture><source media="(max-width: 600px)" srcset="./assets/about-small.svg"><img src="./assets/about.svg" width="100%" alt="I’m a student and indie developer in New Delhi. I build ZenVoice, a dictation app for Mac, and work on speech recognition at BuilderHelm. Most days I’m somewhere between a Python training run, a Metal kernel and a native app. The problem I keep coming back to is what happens between the last word you say and the first line you see. A speech model has to hear you in a noisy room. The app has to tell a pause from the end of a sentence. Then a text model has to clean up the result without changing what you meant. I want all three steps to run on the device in your hand."></picture>
 
-[Explore our models](https://huggingface.co/BuilderHelm/models) · [Browse the SDKs](https://github.com/orgs/BuilderHelm/repositories) · [Try ZenVoice](https://getzenvoice.com/)
+<p align="center">
+  <a href="https://huggingface.co/BuilderHelm/models"><img src="./assets/link-models.png" width="274" alt="Explore our models on Hugging Face, ready for Core ML, Metal and GGUF" /></a>
+  <a href="https://github.com/orgs/BuilderHelm/repositories"><img src="./assets/link-sdks.png" width="274" alt="Browse the SDKs: live captions, voice detection and GPU speech for your app" /></a>
+  <a href="https://getzenvoice.com/"><img src="./assets/link-zenvoice.png" width="274" alt="Try ZenVoice: speak into any app and get clean text, all on your device" /></a>
+</p>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
@@ -101,7 +105,10 @@ At BuilderHelm we fine-tune models, experiment with their architecture and publi
 
 Nano fits into less than half a gigabyte of GPU memory. The larger model cuts average word error rate by 1.58 percentage points. These measurements apply to our M5 test machine.
 
-[Get Nano](https://huggingface.co/BuilderHelm/Cohere-Transcribe-2-Nano-Metal) · [Get the full-size model](https://huggingface.co/BuilderHelm/Cohere-Transcribe-2-Metal)
+<p align="center">
+  <a href="https://huggingface.co/BuilderHelm/Cohere-Transcribe-2-Nano-Metal"><img src="./assets/link-nano.png" width="412" alt="Get Nano: 360× real time in a 427 MB download" /></a>
+  <a href="https://huggingface.co/BuilderHelm/Cohere-Transcribe-2-Metal"><img src="./assets/link-full.png" width="412" alt="Get the full-size model: 3.70% word error rate in a 2.09 GB download" /></a>
+</p>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
