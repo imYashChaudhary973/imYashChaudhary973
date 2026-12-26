@@ -10,11 +10,9 @@
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-### About me
+<h3><picture><source media="(prefers-color-scheme: light)" srcset="./assets/title-about-light.svg"><img src="./assets/title-about.svg" height="28" alt="About me"></picture></h3>
 
-I’m a student and indie developer in New Delhi. I build [ZenVoice](https://getzenvoice.com/), a dictation app for Mac, and work on speech recognition at [BuilderHelm](https://github.com/BuilderHelm). Most days I’m somewhere between a Python training run, a Metal kernel and a native app.
-
-The problem I keep coming back to is what happens **between the last word you say and the first line you see**. A speech model has to hear you in a noisy room. The app has to tell a pause from the end of a sentence. Then a text model has to clean up the result without changing what you meant. I want all three steps to run on the device in your hand.
+<picture><source media="(max-width: 600px)" srcset="./assets/about-small.svg"><img src="./assets/about.svg" width="100%" alt="I’m a student and indie developer in New Delhi. I build ZenVoice, a dictation app for Mac, and work on speech recognition at BuilderHelm. Most days I’m somewhere between a Python training run, a Metal kernel and a native app. The problem I keep coming back to is what happens between the last word you say and the first line you see. A speech model has to hear you in a noisy room. The app has to tell a pause from the end of a sentence. Then a text model has to clean up the result without changing what you meant. I want all three steps to run on the device in your hand."></picture>
 
 [Explore our models](https://huggingface.co/BuilderHelm/models) · [Browse the SDKs](https://github.com/orgs/BuilderHelm/repositories) · [Try ZenVoice](https://getzenvoice.com/)
 
@@ -54,10 +52,10 @@ The problem I keep coming back to is what happens **between the last word you sa
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-### Engineering focus
+<h3><picture><source media="(prefers-color-scheme: light)" srcset="./assets/title-engineering-light.svg"><img src="./assets/title-engineering.svg" height="28" alt="Engineering focus"></picture></h3>
 
 <details open>
-<summary><strong>Speech recognition</strong> · Can a second pass through the same layers catch more words?</summary>
+<summary><picture><source media="(max-width: 600px)" srcset="./assets/ask-speech-small.svg"><img src="./assets/ask-speech.svg" width="94%" align="middle" alt="Speech recognition: Can a second pass through the same layers catch more words?"></picture></summary>
 
 I tried feeding an encoder’s early predictions back through a group of layers. On our 25-language test, the experimental model ran 18–25% slower on the M5 Neural Engine. Its average word error rate was 0.10 percentage points lower than V2’s, a difference small enough to be noise.
 
@@ -66,7 +64,7 @@ I tried feeding an encoder’s early predictions back through a group of layers.
 </details>
 
 <details>
-<summary><strong>On-device inference</strong> · When should speech run on the GPU?</summary>
+<summary><picture><source media="(max-width: 600px)" srcset="./assets/ask-inference-small.svg"><img src="./assets/ask-inference.svg" width="94%" align="middle" alt="On-device inference: When should speech run on the GPU?"></picture></summary>
 
 I write Metal kernels and test Core ML models on the Neural Engine. I measure how long a short utterance takes, how much memory the model uses, and whether the transcript still matches the original implementation.
 
@@ -75,7 +73,7 @@ I write Metal kernels and test Core ML models on the Neural Engine. I measure ho
 </details>
 
 <details>
-<summary><strong>Dictation</strong> · How much should a model edit what you said?</summary>
+<summary><picture><source media="(max-width: 600px)" srcset="./assets/ask-dictation-small.svg"><img src="./assets/ask-dictation.svg" width="94%" align="middle" alt="Dictation: How much should a model edit what you said?"></picture></summary>
 
 I train small models to punctuate speech, restore capitalization and remove false starts. The tricky part is preserving names, numbers and deliberate repetition.
 
@@ -84,7 +82,7 @@ I train small models to punctuate speech, restore capitalization and remove fals
 </details>
 
 <details>
-<summary><strong>Streaming audio</strong> · How do you know when someone has finished speaking?</summary>
+<summary><picture><source media="(max-width: 600px)" srcset="./assets/ask-streaming-small.svg"><img src="./assets/ask-streaming.svg" width="94%" align="middle" alt="Streaming audio: How do you know when someone has finished speaking?"></picture></summary>
 
 A pause can mean “I’m done” or “I’m thinking.” I’m exploring how voice activity detection and an end-of-utterance model can work together so the keyboard responds quickly without cutting off the next phrase.
 
@@ -100,25 +98,17 @@ A pause can mean “I’m done” or “I’m thinking.” I’m exploring how v
 
 At BuilderHelm we fine-tune models, experiment with their architecture and publish device-ready versions of other teams’ work. Here are three places to dig into the results.
 
-| Release | What we tested |
-| --- | --- |
-| [Cadence Masubi V2](https://huggingface.co/BuilderHelm/Cadence-Masubi-V2-Multilingual-CoreML) | Fine-tuning on **104.3 hours** of multilingual speech, then exporting FP16 and INT8 versions of the same checkpoint. |
-| [Llama Kanso Fude](https://huggingface.co/BuilderHelm/Llama-Kanso-Fude-1.0) | Training on **212,545 examples** to turn raw transcripts into punctuated text and remove disfluencies. |
-| [Cohere Transcribe 2 on Metal](https://github.com/BuilderHelm/BuilderHelmMetal#readme) | Comparing two GPU implementations on an **Apple M5** across 14 languages. Nano took 26 ms per clip at the median, versus 71 ms for the larger model. |
+<p align="center">
+  <a href="https://huggingface.co/BuilderHelm/Cadence-Masubi-V2-Multilingual-CoreML"><img src="./assets/model-cadence.svg" width="274" alt="Cadence Masubi V2: fine-tuned on 104.3 hours of multilingual speech, then exported as FP16 and INT8 from the same checkpoint" /></a>
+  <a href="https://huggingface.co/BuilderHelm/Llama-Kanso-Fude-1.0"><img src="./assets/model-fude.svg" width="274" alt="Llama Kanso Fude: trained on 212,545 examples to turn raw transcripts into punctuated text and remove disfluencies" /></a>
+  <a href="https://github.com/BuilderHelm/BuilderHelmMetal#readme"><img src="./assets/model-cohere.svg" width="274" alt="Cohere Transcribe 2 on Metal: two builds on an Apple M5 across 14 languages. Nano takes 26 ms per clip at the median, the larger model 71 ms" /></a>
+</p>
 
-<details>
-<summary><strong>Compare the two Metal builds</strong> · Speed, accuracy and GPU memory</summary>
-
-| M5 benchmark | [Nano](https://huggingface.co/BuilderHelm/Cohere-Transcribe-2-Nano-Metal) | [Full size](https://huggingface.co/BuilderHelm/Cohere-Transcribe-2-Metal) |
-| --- | ---: | ---: |
-| Speed relative to real time | 360× | 127× |
-| Average word error rate | 5.28% | 3.70% |
-| GPU memory | 0.49 GB | 2.18 GB |
-| Download | 427 MB | 2.09 GB |
+<picture><source media="(max-width: 600px)" srcset="./assets/benchmark-small.svg"><img src="./assets/benchmark.svg" width="100%" alt="Apple M5 benchmark, Nano versus full size. Speed relative to real time: 360× and 127×. Average word error rate: 5.28% and 3.70%. GPU memory: 0.49 GB and 2.18 GB. Download: 427 MB and 2.09 GB."></picture>
 
 Nano fits into less than half a gigabyte of GPU memory. The larger model cuts average word error rate by 1.58 percentage points. These measurements apply to our M5 test machine.
 
-</details>
+[Get Nano](https://huggingface.co/BuilderHelm/Cohere-Transcribe-2-Nano-Metal) · [Get the full-size model](https://huggingface.co/BuilderHelm/Cohere-Transcribe-2-Metal)
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
@@ -145,12 +135,9 @@ Nano fits into less than half a gigabyte of GPU memory. The larger model cuts av
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-### Current focus
+<h3><picture><source media="(prefers-color-scheme: light)" srcset="./assets/title-focus-light.svg"><img src="./assets/title-focus.svg" height="28" alt="Current focus"></picture></h3>
 
-- **Shipping** · Improving the Mac dictation experience and bringing ZenVoice to iPhone and Android.
-- **Building** · Making it easier to switch speech models without rewriting the audio capture, streaming and captioning code in an app.
-- **Testing** · Measuring how accents, background noise and long pauses affect multilingual transcription.
-- **Exploring next** · Trying smaller models and fewer inference steps to shorten the wait for a finished sentence on mobile hardware.
+<picture><source media="(max-width: 600px)" srcset="./assets/focus-small.svg"><img src="./assets/focus.svg" width="100%" alt="Shipping: Improving the Mac dictation experience and bringing ZenVoice to iPhone and Android. Building: Making it easier to switch speech models without rewriting the audio capture, streaming and captioning code in an app. Testing: Measuring how accents, background noise and long pauses affect multilingual transcription. Exploring next: Trying smaller models and fewer inference steps to shorten the wait for a finished sentence on mobile hardware."></picture>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
