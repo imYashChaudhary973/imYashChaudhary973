@@ -147,5 +147,4 @@ Nano fits into less than half a gigabyte of GPU memory. The larger model cuts av
   <a href="https://x.com/ZenVoiceAI"><img src="./assets/zenvoice-x.png" height="40" alt="ZenVoice on X" /></a>
   <a href="https://huggingface.co/imYash973"><img src="./assets/hugging-face.png" height="40" alt="Hugging Face" /></a>
   <a href="https://www.linkedin.com/in/imychaudhary22/"><img src="./assets/linkedin.png" height="40" alt="LinkedIn" /></a>
-  <a href="https://yashchaudhary.dev/"><img src="./assets/website.png" height="40" alt="yashchaudhary.dev" /></a>
 </p>
