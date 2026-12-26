@@ -1,4 +1,4 @@
-<a href="https://yashchaudhary.dev/"><img src="./assets/header.svg" width="100%" alt="Yash Chaudhary · On-device speech and native apps" /></a>
+<a href="https://yashchaudhary.dev/"><picture><source media="(max-width: 600px)" srcset="./assets/header-cores-small.svg"><img src="./assets/header-cores.svg" width="100%" alt="Yash Chaudhary: speech models, Metal inference, dictation apps and Swift SDKs"></picture></a>
 
 <p align="center">
   <a href="https://github.com/BuilderHelm"><img src="./assets/top-builderhelm.png" height="40" alt="BuilderHelm on GitHub" /></a>
