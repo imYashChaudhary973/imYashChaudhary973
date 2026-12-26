@@ -8,7 +8,9 @@
   <a href="https://x.com/ZenVoiceAI">X @ZenVoiceAI</a>
 </p>
 
-## About me
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+### About me
 
 I’m a student and indie developer in New Delhi. I build [ZenVoice](https://getzenvoice.com/), a dictation app for Mac, and work on speech recognition at [BuilderHelm](https://github.com/BuilderHelm). Most days I’m somewhere between a Python training run, a Metal kernel and a native app.
 
@@ -16,7 +18,9 @@ The problem I keep coming back to is what happens **between the last word you sa
 
 [Explore our models](https://huggingface.co/BuilderHelm/models) · [Browse the SDKs](https://github.com/orgs/BuilderHelm/repositories) · [Try ZenVoice](https://getzenvoice.com/)
 
-## Technical stack
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+### Technical stack
 
 ![Languages and tools including Swift, Kotlin, Metal, Python, C++, TypeScript, Core ML, PyTorch, Hugging Face, NumPy, Jupyter, OpenCV, Xcode, Android, Gradle, Electron, React, Node.js, Vite, Tailwind CSS, Cloudflare, PostgreSQL, Git and GitHub Actions](./assets/stack.png)
 
@@ -33,7 +37,9 @@ The problem I keep coming back to is what happens **between the last word you sa
 
 </details>
 
-## Featured engineering work
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+### Featured engineering work
 
 <p align="center">
   <a href="https://github.com/BuilderHelm/BuilderHelmAudio"><img width="49%" src="./assets/audio.svg" alt="BuilderHelmAudio — Swift SDK for live captions, voice detection and speaker diarization" /></a>
@@ -46,7 +52,9 @@ The problem I keep coming back to is what happens **between the last word you sa
   <a href="https://github.com/imYashChaudhary973/BuilderHelm"><img width="49%" src="./assets/builder.svg" alt="BuilderHelm — desktop workspace for coding agents" /></a>
 </p>
 
-## Engineering focus
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+### Engineering focus
 
 <details open>
 <summary><strong>Speech recognition</strong> · Can a second pass through the same layers catch more words?</summary>
@@ -84,7 +92,9 @@ A pause can mean “I’m done” or “I’m thinking.” I’m exploring how v
 
 </details>
 
-## Models and benchmarks
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+### Models and benchmarks
 
 [![BuilderHelm model repositories and most downloaded models over the last 30 days](./assets/models.svg)](https://huggingface.co/BuilderHelm/models?sort=downloads)
 
@@ -110,11 +120,13 @@ Nano fits into less than half a gigabyte of GPU memory. The larger model cuts av
 
 </details>
 
-## GitHub analytics
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+### GitHub analytics
 
 [![GitHub overview with eight contribution metrics](./assets/activity.svg)](https://github.com/imYashChaudhary973?tab=overview)
 
-### Languages and repositories
+#### Languages and repositories
 
 [![Language mix by source bytes across eight projects, led by Swift, TypeScript and Python](./assets/languages.svg)](#technical-stack)
 
@@ -124,14 +136,16 @@ Nano fits into less than half a gigabyte of GPU memory. The larger model cuts av
 
 <sub>Project totals include all contributors. Commit counts cover each repository’s default branch.</sub>
 
-### Contribution activity
+#### Contribution activity
 
 [![Daily contributions over the GitHub calendar year](./assets/calendar.svg)](https://github.com/imYashChaudhary973?tab=overview)
 [![Contributions by week for the last twelve weeks and by weekday over the full calendar](./assets/patterns.svg)](https://github.com/imYashChaudhary973?tab=overview)
 
 <sub>GitHub’s calendar includes contributions with private details hidden. Commit, pull request and repository counts reflect the activity GitHub makes visible. Weekly labels mark the start of each seven-day period.</sub>
 
-## Current focus
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+### Current focus
 
 - **Shipping** · Improving the Mac dictation experience and bringing ZenVoice to iPhone and Android.
 - **Building** · Making it easier to switch speech models without rewriting the audio capture, streaming and captioning code in an app.
