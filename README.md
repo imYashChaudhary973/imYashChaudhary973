@@ -138,7 +138,7 @@ Nano fits into less than half a gigabyte of GPU memory. The larger model cuts av
 - **Testing** · Measuring how accents, background noise and long pauses affect multilingual transcription.
 - **Exploring next** · Trying smaller models and fewer inference steps to shorten the wait for a finished sentence on mobile hardware.
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ### Find me online
 
