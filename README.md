@@ -143,9 +143,11 @@ Nano fits into less than half a gigabyte of GPU memory. The larger model cuts av
 
 <h3 align="center" id="find-me-online"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/heading-find-me-online-light.svg"><img src="./assets/heading-find-me-online.svg" width="510" alt="Find me online"></picture></h3>
 
-<p>
-  <a href="https://x.com/imYash973"><img src="./assets/personal-x.png" height="40" alt="Personal X" /></a>
-  <a href="https://x.com/ZenVoiceAI"><img src="./assets/zenvoice-x.png" height="40" alt="ZenVoice on X" /></a>
-  <a href="https://huggingface.co/BuilderHelm"><img src="./assets/hugging-face.png" height="40" alt="BuilderHelm on Hugging Face" /></a>
-  <a href="https://www.linkedin.com/in/imychaudhary22/"><img src="./assets/linkedin.png" height="40" alt="LinkedIn" /></a>
+<p align="center">
+  <a href="https://x.com/imYash973"><img src="./assets/contact-x.png" width="160" alt="Personal X" /></a>
+  <a href="https://x.com/ZenVoiceAI"><img src="./assets/contact-zenvoice.png" width="160" alt="ZenVoice on X" /></a>
+  <a href="https://huggingface.co/BuilderHelm"><img src="./assets/contact-huggingface.png" width="160" alt="BuilderHelm on Hugging Face" /></a>
+  <a href="https://www.linkedin.com/in/imychaudhary22/"><img src="./assets/contact-linkedin.png" width="160" alt="LinkedIn" /></a>
 </p>
+
+<img src="./assets/divider.svg" width="100%" alt="" />

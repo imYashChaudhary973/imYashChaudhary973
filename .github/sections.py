@@ -50,6 +50,12 @@ class Mono:
     def save(self, name, width, height):
         write(name, width, height, [f'<defs>{"".join(self.defs.values())}</defs>', *self.body])
 
+    def save_png(self, name, width, height):
+        self.save(name, width, height)
+        svg = out / f"{name}.svg"
+        svg.with_suffix(".png").write_bytes(bytes(resvg_py.svg_to_bytes(svg_string=svg.read_text(encoding="utf8"), width=width * 3)))
+        svg.unlink()
+
 
 def write(name, width, height, body):
     svg = f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" font-family="Arial,sans-serif">'
@@ -226,10 +232,17 @@ for width, *group in link_cards:
         m.line(18, 86, label, 15, white, 700)
         for i, line in enumerate(lines):
             m.line(18, 110 + 20 * i, line, 12.5, gray)
-        m.save(f"link-{name}", width, height)
-        svg = out / f"link-{name}.svg"
-        svg.with_suffix(".png").write_bytes(bytes(resvg_py.svg_to_bytes(svg_string=svg.read_text(encoding="utf8"), width=width * 3)))
-        svg.unlink()
+        m.save_png(f"link-{name}", width, height)
+
+# Contact badges, all the same size. Four fit in a row, or two on a phone.
+for name, logo, label in [("x", "x", "Personal X"), ("zenvoice", "zenvoice", "ZenVoice on X"),
+                          ("huggingface", "huggingface", "Hugging Face"), ("linkedin", "linkedin", "LinkedIn")]:
+    m = Mono()
+    image = b64encode(Path(f".github/logos/{logo}.png").read_bytes()).decode()
+    m.body += ['<rect x=".5" y=".5" width="159" height="43" rx="11" fill="#171a21" stroke="#353841"/>',
+               f'<image x="14" y="11" width="22" height="22" href="data:image/png;base64,{image}"/>']
+    m.line(47, 26.5, label, 13, white, 700)
+    m.save_png(f"contact-{name}", 160, 44)
 
 # Model cards
 for name, kind, color, value, unit, title, lines in [
