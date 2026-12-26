@@ -1,11 +1,10 @@
 <a href="https://yashchaudhary.dev/"><img src="./assets/header.svg" width="100%" alt="Yash Chaudhary · On-device speech and native apps" /></a>
 
 <p align="center">
-  <a href="https://yashchaudhary.dev/">Website</a> ·
-  <a href="https://github.com/BuilderHelm">BuilderHelm</a> ·
-  <a href="https://huggingface.co/BuilderHelm">Hugging Face</a> ·
-  <a href="https://x.com/imYash973">X @imYash973</a> ·
-  <a href="https://x.com/ZenVoiceAI">X @ZenVoiceAI</a>
+  <a href="https://github.com/BuilderHelm"><img src="./assets/top-builderhelm.png" height="40" alt="BuilderHelm on GitHub" /></a>
+  <a href="https://huggingface.co/BuilderHelm"><img src="./assets/hugging-face.png" height="40" alt="BuilderHelm on Hugging Face" /></a>
+  <a href="https://x.com/imYash973"><img src="./assets/top-x-personal.png" height="40" alt="@imYash973 on X" /></a>
+  <a href="https://x.com/ZenVoiceAI"><img src="./assets/top-x-zenvoice.png" height="40" alt="@ZenVoiceAI on X" /></a>
 </p>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
