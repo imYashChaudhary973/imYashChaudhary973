@@ -145,7 +145,7 @@ focus = [
     ("Exploring next", lime, "Trying smaller models and fewer inference steps to shorten the wait for a finished sentence on mobile hardware."),
 ]
 
-for suffix, width, pad, size, lead in [("", 846, 24, 15, 25), ("-small", 360, 18, 14, 22)]:
+for suffix, width, pad, size, lead in [("", 846, 22, 15, 25), ("-small", 360, 18, 14, 22)]:
     limit = int((width - 2 * pad) / (size * advance))
 
     m = Mono()
@@ -153,39 +153,40 @@ for suffix, width, pad, size, lead in [("", 846, 24, 15, 25), ("-small", 360, 18
     m.body.insert(0, box(width, height))
     m.save(f"about{suffix}", width, height)
 
-    # Questions sit beside GitHub's arrow without a box, so the arrow and cards share a left edge.
+    # Questions sit beside GitHub's arrow, which is about 13px wide. Adding that to the positions here
+    # lines the text up with the stack card: 22px for the labels, 209px for the icon column.
     # Phones get one set of mid-tones that reads on both dark and light pages.
     for name, label, color, question in [*questions, ("stack", "Inside the stack", lime, "Frameworks, model formats and hardware")]:
         if suffix:
             m = Mono()
-            m.line(6, 17, label, 14, mid[color], 700)
+            m.line(5, 17, label, 14, mid[color], 700)
             lines = wrap(question, int((338 - 6) / (13 * advance)))
             for i, line in enumerate(lines):
-                m.line(6, 39 + 20 * i, line, 13, "#767e89")
-            m.save(f"ask-{name}-small", 338, 32 + 20 * len(lines))
+                m.line(5, 39 + 20 * i, line, 13, "#767e89")
+            m.save(f"row-{name}-small", 338, 32 + 20 * len(lines))
             continue
         for theme, tint, ink in [("", color, soft), ("-light", dark[color], "#1f2328")]:
             m = Mono()
-            m.line(6, 17, label, 15, tint, 700)
-            m.line(192, 17, question, 15, ink)
-            m.save(f"ask-{name}{theme}", 794, 30)
+            m.line(9, 17, label, 15, tint, 700)
+            m.line(196, 17, question, 15, ink)
+            m.save(f"row-{name}{theme}", 794, 30)
 
     for name, _, color, _ in questions:
         m = Mono()
         size_a, lead_a = (14, 24) if not suffix else (13, 21)
         height = prose(m, [answers[name]], pad, 32, int((width - 2 * pad) / (size_a * advance)), size_a, lead_a, color) + 22
         m.body.insert(0, box(width, height))
-        m.save(f"answer-{name}{suffix}", width, height)
+        m.save(f"detail-{name}{suffix}", width, height)
 
     m = Mono()
-    height = rows(m, focus, pad, width - 2 * pad, size, lead, 0 if suffix else 156)
+    height = rows(m, focus, pad, width - 2 * pad, size, lead, 0 if suffix else 187)
     m.body.insert(0, box(width, height))
     m.save(f"focus{suffix}", width, height)
 
     m = Mono()
-    height = rows(m, stack, pad, width - 2 * pad, *((13, 21, 0) if suffix else (14, 24, 156)))
+    height = rows(m, stack, pad, width - 2 * pad, *((13, 21, 0) if suffix else (14, 24, 187)))
     m.body.insert(0, box(width, height))
-    m.save(f"answer-stack{suffix}", width, height)
+    m.save(f"detail-stack{suffix}", width, height)
 
 for name, label, color in buttons:
     m = Mono()
