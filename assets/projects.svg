@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 312" font-family="Arial,sans-serif">
 <rect x="0" y="0" width="960" height="312" rx="16" fill="#0b0c10"/>
 <text x="24" y="36" font-size="16" fill="#ccfa7b" font-weight="700" text-anchor="start">PUBLIC PROJECTS</text>
-<text x="934" y="36" font-size="15" fill="#b1b3c1" font-weight="500" text-anchor="end">Through 26 Dec 2026</text>
+<text x="934" y="36" font-size="15" fill="#b1b3c1" font-weight="500" text-anchor="end">Through 27 Dec 2026</text>
 <text x="525" y="78" font-size="17" fill="#b1b3c1" font-weight="500" text-anchor="end">Commits</text>
 <text x="735" y="78" font-size="17" fill="#b1b3c1" font-weight="500" text-anchor="end">Merged PRs</text>
 <text x="922" y="78" font-size="17" fill="#b1b3c1" font-weight="500" text-anchor="end">Releases</text>
