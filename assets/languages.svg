@@ -1,48 +1,48 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 338" font-family="Arial,sans-serif">
 <rect x="0" y="0" width="960" height="338" rx="16" fill="#0b0c10"/>
 <text x="24" y="36" font-size="16" fill="#ccfa7b" font-weight="700" text-anchor="start">LANGUAGES   /   CODE BYTES</text>
-<text x="934" y="36" font-size="15" fill="#b1b3c1" font-weight="500" text-anchor="end">Through 29 Dec 2026</text>
-<circle cx="155" cy="172" r="91" fill="none" stroke="#ffac79" stroke-width="25" stroke-dasharray="356.2221 600" transform="rotate(-90.00000 155 172)"/>
+<text x="934" y="36" font-size="15" fill="#b1b3c1" font-weight="500" text-anchor="end">Through 31 Dec 2026</text>
+<circle cx="155" cy="172" r="91" fill="none" stroke="#ffac79" stroke-width="25" stroke-dasharray="356.3538 600" transform="rotate(-90.00000 155 172)"/>
 <rect x="315" y="70" width="12" height="12" rx="4" fill="#ffac79"/>
 <text x="339" y="83" font-size="18" fill="#f7f7fa" font-weight="500" text-anchor="start">Swift</text>
 <text x="588" y="83" font-size="18" fill="#ffac79" font-weight="700" text-anchor="end">62.3%</text>
-<circle cx="155" cy="172" r="91" fill="none" stroke="#b89aff" stroke-width="25" stroke-dasharray="126.3169 600" transform="rotate(134.28597 155 172)"/>
+<circle cx="155" cy="172" r="91" fill="none" stroke="#b89aff" stroke-width="25" stroke-dasharray="125.7764 600" transform="rotate(134.36886 155 172)"/>
 <rect x="315" y="108" width="12" height="12" rx="4" fill="#b89aff"/>
 <text x="339" y="121" font-size="18" fill="#f7f7fa" font-weight="500" text-anchor="start">TypeScript</text>
-<text x="588" y="121" font-size="18" fill="#b89aff" font-weight="700" text-anchor="end">22.1%</text>
-<circle cx="155" cy="172" r="91" fill="none" stroke="#ccfa7b" stroke-width="25" stroke-dasharray="49.8900 600" transform="rotate(213.81814 155 172)"/>
+<text x="588" y="121" font-size="18" fill="#b89aff" font-weight="700" text-anchor="end">22.0%</text>
+<circle cx="155" cy="172" r="91" fill="none" stroke="#ccfa7b" stroke-width="25" stroke-dasharray="50.4673 600" transform="rotate(213.56067 155 172)"/>
 <rect x="315" y="146" width="12" height="12" rx="4" fill="#ccfa7b"/>
 <text x="339" y="159" font-size="18" fill="#f7f7fa" font-weight="500" text-anchor="start">Python</text>
-<text x="588" y="159" font-size="18" fill="#ccfa7b" font-weight="700" text-anchor="end">8.7%</text>
-<circle cx="155" cy="172" r="91" fill="none" stroke="#67c6fe" stroke-width="25" stroke-dasharray="13.2377 600" transform="rotate(245.23007 155 172)"/>
+<text x="588" y="159" font-size="18" fill="#ccfa7b" font-weight="700" text-anchor="end">8.8%</text>
+<circle cx="155" cy="172" r="91" fill="none" stroke="#67c6fe" stroke-width="25" stroke-dasharray="13.1810 600" transform="rotate(245.33607 155 172)"/>
 <rect x="315" y="184" width="12" height="12" rx="4" fill="#67c6fe"/>
 <text x="339" y="197" font-size="18" fill="#f7f7fa" font-weight="500" text-anchor="start">CSS</text>
 <text x="588" y="197" font-size="18" fill="#67c6fe" font-weight="700" text-anchor="end">2.3%</text>
-<circle cx="155" cy="172" r="91" fill="none" stroke="#e08cb8" stroke-width="25" stroke-dasharray="6.1807 600" transform="rotate(253.56484 155 172)"/>
+<circle cx="155" cy="172" r="91" fill="none" stroke="#e08cb8" stroke-width="25" stroke-dasharray="6.1542 600" transform="rotate(253.63517 155 172)"/>
 <rect x="315" y="222" width="12" height="12" rx="4" fill="#e08cb8"/>
 <text x="339" y="235" font-size="18" fill="#f7f7fa" font-weight="500" text-anchor="start">HTML</text>
 <text x="588" y="235" font-size="18" fill="#e08cb8" font-weight="700" text-anchor="end">1.1%</text>
-<circle cx="155" cy="172" r="91" fill="none" stroke="#56d6ba" stroke-width="25" stroke-dasharray="5.5678 600" transform="rotate(257.45635 155 172)"/>
+<circle cx="155" cy="172" r="91" fill="none" stroke="#56d6ba" stroke-width="25" stroke-dasharray="5.5440 600" transform="rotate(257.51003 155 172)"/>
 <rect x="315" y="260" width="12" height="12" rx="4" fill="#56d6ba"/>
 <text x="339" y="273" font-size="18" fill="#f7f7fa" font-weight="500" text-anchor="start">Shell</text>
 <text x="588" y="273" font-size="18" fill="#56d6ba" font-weight="700" text-anchor="end">1.0%</text>
-<circle cx="155" cy="172" r="91" fill="none" stroke="#ffdc7a" stroke-width="25" stroke-dasharray="4.3598 600" transform="rotate(260.96197 155 172)"/>
+<circle cx="155" cy="172" r="91" fill="none" stroke="#ffdc7a" stroke-width="25" stroke-dasharray="4.3411 600" transform="rotate(261.00065 155 172)"/>
 <rect x="632" y="70" width="12" height="12" rx="4" fill="#ffdc7a"/>
 <text x="656" y="83" font-size="18" fill="#f7f7fa" font-weight="500" text-anchor="start">Kotlin</text>
 <text x="905" y="83" font-size="18" fill="#ffdc7a" font-weight="700" text-anchor="end">0.8%</text>
-<circle cx="155" cy="172" r="91" fill="none" stroke="#a2a4ff" stroke-width="25" stroke-dasharray="3.7783 600" transform="rotate(263.70699 155 172)"/>
+<circle cx="155" cy="172" r="91" fill="none" stroke="#a2a4ff" stroke-width="25" stroke-dasharray="3.7621 600" transform="rotate(263.73393 155 172)"/>
 <rect x="632" y="108" width="12" height="12" rx="4" fill="#a2a4ff"/>
 <text x="656" y="121" font-size="18" fill="#f7f7fa" font-weight="500" text-anchor="start">C++</text>
 <text x="905" y="121" font-size="18" fill="#a2a4ff" font-weight="700" text-anchor="end">0.7%</text>
-<circle cx="155" cy="172" r="91" fill="none" stroke="#fa7d80" stroke-width="25" stroke-dasharray="2.8439 600" transform="rotate(266.08588 155 172)"/>
+<circle cx="155" cy="172" r="91" fill="none" stroke="#fa7d80" stroke-width="25" stroke-dasharray="2.8317 600" transform="rotate(266.10263 155 172)"/>
 <rect x="632" y="146" width="12" height="12" rx="4" fill="#fa7d80"/>
 <text x="656" y="159" font-size="18" fill="#f7f7fa" font-weight="500" text-anchor="start">JavaScript</text>
 <text x="905" y="159" font-size="18" fill="#fa7d80" font-weight="700" text-anchor="end">0.5%</text>
-<circle cx="155" cy="172" r="91" fill="none" stroke="#c5d1e1" stroke-width="25" stroke-dasharray="1.9950 600" transform="rotate(267.87644 155 172)"/>
+<circle cx="155" cy="172" r="91" fill="none" stroke="#c5d1e1" stroke-width="25" stroke-dasharray="1.9865 600" transform="rotate(267.88553 155 172)"/>
 <rect x="632" y="184" width="12" height="12" rx="4" fill="#c5d1e1"/>
 <text x="656" y="197" font-size="18" fill="#f7f7fa" font-weight="500" text-anchor="start">Metal</text>
 <text x="905" y="197" font-size="18" fill="#c5d1e1" font-weight="700" text-anchor="end">0.3%</text>
-<circle cx="155" cy="172" r="91" fill="none" stroke="#7c8396" stroke-width="25" stroke-dasharray="1.3777 600" transform="rotate(269.13254 155 172)"/>
+<circle cx="155" cy="172" r="91" fill="none" stroke="#7c8396" stroke-width="25" stroke-dasharray="1.3718 600" transform="rotate(269.13625 155 172)"/>
 <rect x="632" y="222" width="12" height="12" rx="4" fill="#7c8396"/>
 <text x="656" y="235" font-size="18" fill="#f7f7fa" font-weight="500" text-anchor="start">Other</text>
 <text x="905" y="235" font-size="18" fill="#7c8396" font-weight="700" text-anchor="end">0.2%</text>

@@ -381,7 +381,7 @@
 <rect x="866" y="162" width="13" height="13" rx="3" fill="#21232b"/>
 <rect x="866" y="178" width="13" height="13" rx="3" fill="#638747"/>
 <rect x="882" y="82" width="13" height="13" rx="3" fill="#21232b"/>
-<rect x="882" y="98" width="13" height="13" rx="3" fill="#3d5233"/>
+<rect x="882" y="98" width="13" height="13" rx="3" fill="#21232b"/>
 <rect x="882" y="114" width="13" height="13" rx="3" fill="#638747"/>
 <rect x="882" y="130" width="13" height="13" rx="3" fill="#ccfa7b"/>
 <rect x="882" y="146" width="13" height="13" rx="3" fill="#638747"/>
@@ -390,6 +390,8 @@
 <rect x="898" y="82" width="13" height="13" rx="3" fill="#ccfa7b"/>
 <rect x="898" y="98" width="13" height="13" rx="3" fill="#ccfa7b"/>
 <rect x="898" y="114" width="13" height="13" rx="3" fill="#ccfa7b"/>
+<rect x="898" y="130" width="13" height="13" rx="3" fill="#ccfa7b"/>
+<rect x="898" y="146" width="13" height="13" rx="3" fill="#ccfa7b"/>
 <text x="24" y="232" font-size="16" fill="#f7f7fa" font-weight="600" text-anchor="start">Contributions per day</text>
 <rect x="455" y="219" width="14" height="14" rx="3" fill="#21232b"/>
 <text x="476" y="232" font-size="15" fill="#b1b3c1" font-weight="500" text-anchor="start">0</text>
