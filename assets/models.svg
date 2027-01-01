@@ -2,30 +2,30 @@
 <rect x="0" y="0" width="310" height="277" rx="16" fill="#0b0c10"/>
 <rect x="322" y="0" width="638" height="277" rx="16" fill="#0b0c10"/>
 <text x="23" y="36" font-size="16" fill="#ccfa7b" font-weight="700" text-anchor="start">HUGGING FACE</text>
-<text x="23" y="90" font-size="43" fill="#f7f7fa" font-weight="700" text-anchor="start">4,843</text>
+<text x="23" y="90" font-size="43" fill="#f7f7fa" font-weight="700" text-anchor="start">6,720</text>
 <text x="23" y="118" font-size="18" fill="#b1b3c1" font-weight="500" text-anchor="start">Downloads in 30 days</text>
-<text x="23" y="179" font-size="37" fill="#ffac79" font-weight="700" text-anchor="start">37</text>
+<text x="23" y="179" font-size="37" fill="#ffac79" font-weight="700" text-anchor="start">39</text>
 <text x="23" y="205" font-size="18" fill="#b1b3c1" font-weight="500" text-anchor="start">Public model repos</text>
-<text x="23" y="250" font-size="15" fill="#b1b3c1" font-weight="500" text-anchor="start">BuilderHelm   /   31 Dec 2026</text>
+<text x="23" y="250" font-size="15" fill="#b1b3c1" font-weight="500" text-anchor="start">BuilderHelm   /   01 Jan 2027</text>
 <text x="346" y="36" font-size="16" fill="#b89aff" font-weight="700" text-anchor="start">MOST DOWNLOADED   /   30 DAYS</text>
-<text x="346" y="74" font-size="17" fill="#f7f7fa" font-weight="500" text-anchor="start">Kanso-Satori-1.0-GGUF</text>
-<text x="928" y="74" font-size="17" fill="#f7f7fa" font-weight="700" text-anchor="end">1,025</text>
+<text x="346" y="74" font-size="17" fill="#f7f7fa" font-weight="500" text-anchor="start">TinyASR</text>
+<text x="928" y="74" font-size="17" fill="#f7f7fa" font-weight="700" text-anchor="end">1,775</text>
 <rect x="346" y="84" width="576" height="5" rx="2" fill="#262730"/>
 <rect x="346" y="84" width="576" height="5" rx="2" fill="#b89aff"/>
-<text x="346" y="117" font-size="17" fill="#f7f7fa" font-weight="500" text-anchor="start">Kanso-Koi-1.0-GGUF</text>
-<text x="928" y="117" font-size="17" fill="#f7f7fa" font-weight="700" text-anchor="end">706</text>
+<text x="346" y="117" font-size="17" fill="#f7f7fa" font-weight="500" text-anchor="start">Kanso-Satori-1.0-GGUF</text>
+<text x="928" y="117" font-size="17" fill="#f7f7fa" font-weight="700" text-anchor="end">1,032</text>
 <rect x="346" y="127" width="576" height="5" rx="2" fill="#262730"/>
-<rect x="346" y="127" width="397" height="5" rx="2" fill="#b89aff"/>
-<text x="346" y="160" font-size="17" fill="#f7f7fa" font-weight="500" text-anchor="start">Parakeet-CTC-110M-GGUF</text>
-<text x="928" y="160" font-size="17" fill="#f7f7fa" font-weight="700" text-anchor="end">511</text>
+<rect x="346" y="127" width="335" height="5" rx="2" fill="#b89aff"/>
+<text x="346" y="160" font-size="17" fill="#f7f7fa" font-weight="500" text-anchor="start">Kanso-Koi-1.0-GGUF</text>
+<text x="928" y="160" font-size="17" fill="#f7f7fa" font-weight="700" text-anchor="end">702</text>
 <rect x="346" y="170" width="576" height="5" rx="2" fill="#262730"/>
-<rect x="346" y="170" width="287" height="5" rx="2" fill="#b89aff"/>
-<text x="346" y="203" font-size="17" fill="#f7f7fa" font-weight="500" text-anchor="start">Cadence-Masubi-Multilingual-GGUF</text>
-<text x="928" y="203" font-size="17" fill="#f7f7fa" font-weight="700" text-anchor="end">387</text>
+<rect x="346" y="170" width="228" height="5" rx="2" fill="#b89aff"/>
+<text x="346" y="203" font-size="17" fill="#f7f7fa" font-weight="500" text-anchor="start">Parakeet-CTC-110M-GGUF</text>
+<text x="928" y="203" font-size="17" fill="#f7f7fa" font-weight="700" text-anchor="end">514</text>
 <rect x="346" y="213" width="576" height="5" rx="2" fill="#262730"/>
-<rect x="346" y="213" width="217" height="5" rx="2" fill="#b89aff"/>
-<text x="346" y="246" font-size="17" fill="#f7f7fa" font-weight="500" text-anchor="start">Cadence-Sae-EN</text>
-<text x="928" y="246" font-size="17" fill="#f7f7fa" font-weight="700" text-anchor="end">326</text>
+<rect x="346" y="213" width="167" height="5" rx="2" fill="#b89aff"/>
+<text x="346" y="246" font-size="17" fill="#f7f7fa" font-weight="500" text-anchor="start">Cadence-Masubi-Multilingual-GGUF</text>
+<text x="928" y="246" font-size="17" fill="#f7f7fa" font-weight="700" text-anchor="end">388</text>
 <rect x="346" y="256" width="576" height="5" rx="2" fill="#262730"/>
-<rect x="346" y="256" width="183" height="5" rx="2" fill="#b89aff"/>
+<rect x="346" y="256" width="126" height="5" rx="2" fill="#b89aff"/>
 </svg>
